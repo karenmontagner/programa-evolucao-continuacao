@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plano de ação · 4 a 16 de novembro · Luciana Bonome</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--navy:#0B1733;--navy3:#2A3E6C;
+--terra:#B8624A;--gold:#C9A353;
+--marfim:#FBF8F2;--areia:#F5EEE0;
+--ink:#1C1C1C;--mut:#8A8578;--lin:#E8E1D6;
+--disp:"Cormorant Garamond",Georgia,serif;
+--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+--hand:"Caveat",cursive;}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:300 15px/1.75 var(--sans);background:var(--marfim)}
+.wrap{max-width:780px;margin:0 auto;padding:0 28px 110px}
+
+.topbar{display:flex;justify-content:space-between;align-items:baseline;padding:44px 0 0;
+font:400 10px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--mut)}
+.topbar .r{color:var(--terra)}
+
+.eyebrow{display:flex;align-items:center;gap:14px;margin:72px 0 18px;
+font:400 10px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--terra)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--terra);flex:none}
+
+h1{font:400 46px/1.12 var(--disp);color:var(--navy);margin:0 0 14px;letter-spacing:-.5px}
+h1 em{font-style:italic;color:var(--terra)}
+.lead{font:400 17px/1.6 var(--disp);color:var(--navy3);margin:0;font-style:italic}
+.meta{font:400 10px/1.5 var(--sans);letter-spacing:.2em;color:var(--mut);margin-top:16px;text-transform:uppercase}
+.hand{font:500 20px/1.2 var(--hand);color:var(--terra);display:inline-block;transform:rotate(-2deg);margin:26px 0 0}
+
+details.sec{border-top:1px solid var(--lin);margin:0}
+details.sec:first-of-type{margin-top:64px}
+details.sec>summary{cursor:pointer;padding:26px 0 22px;list-style:none;
+font:500 23px/1.25 var(--disp);color:var(--navy);display:flex;align-items:baseline;gap:13px}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::before{content:"◆";color:var(--terra);font-size:7px;transition:transform .2s;flex:none;position:relative;top:-5px}
+details.sec[open]>summary::before{transform:rotate(45deg)}
+details.sec>summary:hover{color:var(--terra)}
+.sbody{padding:0 0 42px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:30px 26px;margin:6px 0 46px}
+.card{}
+.cnum{font:400 42px/1 var(--disp);color:var(--navy)}
+.card.win .cnum{color:var(--terra)}
+.clab{font:400 9.5px/1.6 var(--sans);letter-spacing:.17em;text-transform:uppercase;color:var(--mut);margin-top:9px}
+.clab span{display:block;text-transform:none;letter-spacing:.02em;opacity:.8}
+
+.note{border-left:1px solid var(--terra);padding:2px 0 2px 18px;margin:24px 0;font-size:14.5px;color:#3a3a38}
+.note.win{border-left-color:var(--gold)}
+.note.alerta{border-left-color:var(--terra)}
+
+table{width:100%;border-collapse:collapse;margin:22px 0;font-size:13.5px}
+th{text-align:left;padding:0 14px 10px 0;border-bottom:1px solid var(--navy);color:var(--navy);
+font:500 9.5px/1.4 var(--sans);letter-spacing:.17em;text-transform:uppercase}
+td{padding:13px 14px 13px 0;border-bottom:1px solid var(--lin);vertical-align:top}
+tr.win td{color:var(--navy)}
+.mini{font-size:11.5px;color:var(--mut)}
+a{color:var(--terra);text-decoration:none;border-bottom:1px solid rgba(184,98,74,.28)}
+a:hover{border-bottom-color:var(--terra)}
+
+details.day{border-bottom:1px solid var(--lin)}
+details.day.rest{opacity:.5}
+details.day>summary{cursor:pointer;padding:17px 0;display:flex;align-items:baseline;gap:16px;list-style:none}
+details.day>summary::-webkit-details-marker{display:none}
+details.day>summary:hover .ddata{color:var(--terra)}
+.dnum{color:var(--gold);font:400 11px/1 var(--sans);letter-spacing:.1em;flex:none;width:16px}
+.ddata{font:500 16px/1.2 var(--disp);color:var(--navy);letter-spacing:.2px}
+.dsub{color:var(--mut);font-size:12.5px;font-weight:300}
+.dbody{padding:2px 0 26px 32px}
+
+.blk{margin:22px 0}
+.blk.win{}
+h4{font:400 9.5px/1.4 var(--sans);letter-spacing:.19em;text-transform:uppercase;color:var(--terra);margin:0 0 11px}
+.blk p{margin:0 0 9px;font-size:13.8px}
+ul.lst{margin:0;padding-left:0;list-style:none}
+ul.lst li{font-size:13.8px;margin-bottom:9px;padding-left:18px;position:relative}
+ul.lst li::before{content:"◆";position:absolute;left:0;top:0;color:var(--terra);font-size:6px;line-height:2.9}
+
+.ck{display:flex;gap:11px;align-items:flex-start;padding:7px 0;font-size:13.8px;cursor:pointer}
+.ck input{margin-top:4px;width:13px;height:13px;flex:none;accent-color:var(--terra)}
+.ck input:checked+span{opacity:.38;text-decoration:line-through}
+
+.valida{padding:0 0 14px;margin:0 0 4px;
+font:400 9.5px/1.5 var(--sans);letter-spacing:.17em;text-transform:uppercase;color:var(--gold)}
+.mtext{border-left:1px solid var(--lin);padding:4px 0 4px 20px;font-size:14.5px;color:#3a3a38}
+.mtext p{margin:0 0 11px}
+.mtext p:last-child{margin-bottom:0}
+
+footer{margin-top:76px;padding-top:22px;border-top:1px solid var(--lin);display:flex;justify-content:space-between;
+font:400 9.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+footer .r{color:var(--terra)}
+@media(max-width:620px){.wrap{padding:0 20px 80px}h1{font-size:33px}.dbody{padding-left:0}}
+</style></head><body><div class="wrap">
+
+<div class="topbar"><span class="l">Karen Montagner</span><span class="r">Plano · 04–16 Nov</span></div>
+
+<div class="eyebrow">Programa de Evolução Contínua</div>
+<h1>Plano de ação · <em>4 a 16 de novembro</em></h1>
+<div class="lead">Luciana Bonome, PhD</div>
+<div class="meta">Consultoria VM.K &nbsp;·&nbsp; ciclo de 04/11 a 16/11 de 2026</div>
+<div class="hand">o movimento já existe —</div>
+
+<details class="sec" open><summary><span class="stit">Onde o processo está</span></summary><div class="sbody">
+<div class="note win"><b>Catorze entrevistas realizadas em dez processos, e três chegaram à segunda rodada.</b> A conversa funciona. Agora há dois processos com data marcada: a Celltrion tem duas etapas agendadas e a AbbVie fechou a questão salarial. O ciclo é de conduzir o que já está em andamento.</div>
+
+<div class="cards">
+  <div class="card win"><div class="cnum">14</div><div class="clab">entrevistas realizadas</div></div>
+  <div class="card win"><div class="cnum">10</div><div class="clab">processos com entrevista</div></div>
+  <div class="card win"><div class="cnum">3</div><div class="clab">chegaram à 2ª etapa</div></div>
+  <div class="card"><div class="cnum">5</div><div class="clab">processos em andamento</div></div>
+  <div class="card win"><div class="cnum">2</div><div class="clab">entrevistas a acontecer</div></div>
+  <div class="card"><div class="cnum">2.084</div><div class="clab">seguidores no LinkedIn<br><span>11% são MSL</span></div></div>
+</div>
+
+<h4 style="margin-top:16px">O que a semana trouxe</h4>
+<ul class="lst">
+<li><b>AbbVie</b> — faixa salarial alinhada em 29/10. Próxima etapa é o CE, com todos os candidatos juntos.</li>
+<li><b>Celltrion</b> — duas etapas definidas: fit com o RH e entrevista científica com a Medical Manager.</li>
+<li><b>J&amp;J</b> — a posição é a que Valéria Vianna deixou. A necessidade real é de Porto Alegre.</li>
+<li><b>J&amp;J</b> — devem abrir posições em São Paulo no fim do ano.</li>
+<li><b>Rafael Mantovani</b> — uma hora de conversa. Indicou contato com Carla Mazzuco.</li>
+<li><b>Roger</b> — a companhia dele contratou para o time comercial e deve abrir para o médico.</li>
+<li><b>UCB</b> — candidatura enviada. Mauro Amaral identificado como gestor da área.</li>
+<li><b>Boehringer</b> — candidatura concluída pelo portal.</li>
+</ul>
+
+<div class="note"><b>Conteúdo.</b> A audiência tem 11% de Medical Science Liaison e o conteúdo alcançou 3%
+no último período. As três peças deste ciclo foram escritas para falar com a faixa sênior que já segue o perfil.</div>
+</div></details><details class="sec" open><summary><span class="stit">Os treze dias</span></summary><div class="sbody"><div class="note">Cada item tem caixa de marcação. O progresso fica salvo neste navegador.</div><details class="day" open><summary><span class="dnum">1</span><span class="ddata">Quarta · 04/11</span><span class="dsub">Posições abertas e primeiro contato na UCB</span></summary><div class="dbody"><div class="blk win"><h4>Celltrion — atenção à agenda</h4>
+<ul class="lst">
+<li>A entrevista de fit pode ser marcada a qualquer momento desta semana.</li>
+<li>Acompanhar e-mail, LinkedIn e WhatsApp ao longo do dia.</li>
+<li>Responder convite de agenda no mesmo dia em que chegar.</li>
+</ul></div><div class="blk"><h4>Networking — Mauro Amaral, UCB</h4>
+<ul class="lst">
+<li>Medical Strategy &amp; Field Lead de Neurologia e Doenças Raras. É o gestor da área.</li>
+<li>Escopo inclui relacionamento com sociedades médicas.</li>
+<li>Texto pronto na seção de mensagens.</li>
+</ul></div><div class="blk"><h4>Posições abertas no ciclo</h4>
+<p class="mini">Detalhamento e nível na seção seguinte.</p><label class="ck"><input type="checkbox"><span><b>Sírio-Libanês</b> — Analista Patologia Molecular Pleno, SP. <a href="https://www.linkedin.com/jobs/view/4479210596/" target="_blank">vaga ↗</a></span></label><label class="ck"><input type="checkbox"><span><b>Roche</b> — Study Start Up Analyst, SP. <a href="https://www.linkedin.com/jobs/view/4479708639/" target="_blank">vaga ↗</a></span></label><label class="ck"><input type="checkbox"><span><b>Teva</b> — Clinical Research Scientist II, SP. <a href="https://www.linkedin.com/jobs/view/4481519027/" target="_blank">vaga ↗</a> <span class="mini">confirmar nível</span></span></label><label class="ck"><input type="checkbox"><span><b>Daiichi Sankyo</b> — Especialista de Farmacovigilância, SP. <a href="https://www.linkedin.com/jobs/view/4478684181/" target="_blank">vaga ↗</a> <span class="mini">confirmar nível</span></span></label></div></div></details><details class="day"><summary><span class="dnum">2</span><span class="ddata">Quinta · 05/11</span><span class="dsub">Primeira publicação e envio prioritário</span></summary><div class="dbody"><div class="blk"><h4>Entre 9h e 11h — publicação</h4>
+<ul class="lst">
+<li>Tema: intercambialidade de biossimilares.</li>
+<li>Texto na seção de conteúdo. Sugestão de conteúdo, validar antes da publicação.</li>
+</ul></div><div class="blk win"><h4>Envio</h4><label class="ck"><input type="checkbox"><span><b>Sírio-Libanês</b> — Analista Patologia Molecular Pleno. Base: currículo da Fagron, com ajuste de headline.</span></label></div><div class="blk"><h4>Networking — Christine Bierhals, UCB</h4>
+<ul class="lst">
+<li>MSL na UCB, neurologia e doenças raras, São Paulo.</li>
+<li>Conversa de par sobre a atuação na companhia.</li>
+</ul></div></div></details><details class="day"><summary><span class="dnum">3</span><span class="ddata">Sexta · 06/11</span><span class="dsub">AbbVie e organização da base</span></summary><div class="dbody"><div class="blk win"><h4>AbbVie — se não houver notícia</h4>
+<ul class="lst">
+<li>O prazo indicado pela Marina vence nesta semana.</li>
+<li>Perguntar o formato da etapa do CE e a previsão de data.</li>
+<li>Texto na seção de mensagens.</li>
+</ul></div><div class="blk"><h4>Organização</h4><label class="ck"><input type="checkbox"><span>Encerrar Gencell. Sem retorno desde a entrevista de 17/09.</span></label><label class="ck"><input type="checkbox"><span>Último contato com a ODC Life Sciences.</span></label><label class="ck"><input type="checkbox"><span>Atualizar a planilha com os envios e as conversas da semana.</span></label></div><div class="blk"><h4>Networking — Gabriele, Pfizer</h4>
+<ul class="lst">
+<li>Contato presencial estabelecido no curso de formação de speaker.</li>
+<li>Mensagem de continuidade.</li>
+</ul></div></div></details><details class="day rest"><summary><span class="dnum">4</span><span class="ddata">Sábado · 07/11</span><span class="dsub">Leitura dirigida</span></summary><div class="dbody"><div class="blk"><h4>Uma hora</h4>
+<ul class="lst">
+<li>Nota Técnica 60/2026 da Anvisa, sobre intercambialidade.</li>
+<li>Portfólio da Celltrion no Brasil.</li>
+</ul></div></div></details><details class="day rest"><summary><span class="dnum">5</span><span class="ddata">Domingo · 08/11</span><span class="dsub">Sem atividade</span></summary><div class="dbody"><div class="blk"><h4>Descanso</h4><p>Sem publicação e sem mensagens.</p></div></div></details><details class="day"><summary><span class="dnum">6</span><span class="ddata">Segunda · 09/11</span><span class="dsub">Segunda publicação</span></summary><div class="dbody"><div class="blk"><h4>Entre 9h e 11h — publicação</h4>
+<ul class="lst">
+<li>Tema: o deslocamento do gargalo na pesquisa clínica.</li>
+<li>Texto na seção de conteúdo. Sugestão de conteúdo, validar antes da publicação.</li>
+</ul></div><div class="blk"><h4>Networking — Carla Mazzuco</h4>
+<ul class="lst">
+<li>Indicação do Rafael Mantovani.</li>
+<li>Está em congresso. Propor call online.</li>
+</ul></div><div class="blk"><h4>Envio</h4><label class="ck"><input type="checkbox"><span><b>Roche</b> — Study Start Up Analyst. Currículo de Coordenação de Pesquisa Clínica serve.</span></label></div></div></details><details class="day"><summary><span class="dnum">7</span><span class="ddata">Terça · 10/11</span><span class="dsub">Monitoramento de oportunidades</span></summary><div class="dbody"><div class="blk"><h4>Mapeamento da semana</h4>
+<ul class="lst">
+<li>Newsletter de vagas publicada às terças.</li>
+<li>Páginas de carreira de UCB, Celltrion, AbbVie, Johnson &amp; Johnson, Roche e Takeda.</li>
+<li>Selecionar apenas posições de entrada ou pleno.</li>
+</ul></div><div class="blk win"><h4>Networking — Roger</h4>
+<ul class="lst">
+<li>Confirmar em que companhia ele está.</li>
+<li>Entender o calendário de abertura do time médico.</li>
+</ul></div></div></details><details class="day"><summary><span class="dnum">8</span><span class="ddata">Quarta · 11/11</span><span class="dsub">Newsletter</span></summary><div class="dbody"><div class="blk"><h4>Entre 9h e 11h — newsletter</h4>
+<ul class="lst">
+<li>Tema: as quatro barreiras à adoção.</li>
+<li>É a peça mais densa do ciclo. Sugestão de conteúdo, validar antes da publicação.</li>
+</ul></div><div class="blk"><h4>Networking — Valéria Vianna</h4>
+<ul class="lst">
+<li>Retomar sobre as posições de São Paulo previstas para o fim do ano.</li>
+</ul></div></div></details><details class="day"><summary><span class="dnum">9</span><span class="ddata">Quinta · 12/11</span><span class="dsub">Envio e conferência de nível</span></summary><div class="dbody"><div class="blk"><h4>Antes de enviar, confirmar o nível</h4>
+<ul class="lst">
+<li><b>Teva</b> — Clinical Research Scientist II. Verificar se o nível II pressupõe atuação prévia na função.</li>
+<li><b>Daiichi Sankyo</b> — Especialista de Farmacovigilância. Verificar se exige experiência anterior em farmacovigilância.</li>
+<li>Enviar apenas as que se confirmarem compatíveis.</li>
+</ul></div><div class="blk"><h4>Networking</h4>
+<ul class="lst">
+<li>Uma conversa nova a partir do mapeamento de terça.</li>
+</ul></div></div></details><details class="day"><summary><span class="dnum">10</span><span class="ddata">Sexta · 13/11</span><span class="dsub">Fechamento da primeira quinzena</span></summary><div class="dbody"><div class="blk"><h4>Revisão</h4><label class="ck"><input type="checkbox"><span>Atualizar a planilha: envios, conversas e mudanças de etapa.</span></label><label class="ck"><input type="checkbox"><span>Conferir o retorno das candidaturas enviadas nos dias 5 e 9.</span></label><label class="ck"><input type="checkbox"><span>Confirmar a situação da Celltrion e da AbbVie.</span></label></div></div></details><details class="day rest"><summary><span class="dnum">11</span><span class="ddata">Sábado · 14/11</span><span class="dsub">Leitura dirigida</span></summary><div class="dbody"><div class="blk"><h4>Uma hora</h4>
+<ul class="lst">
+<li>Material preparatório da entrevista científica, se a etapa ainda não tiver ocorrido.</li>
+</ul></div></div></details><details class="day rest"><summary><span class="dnum">12</span><span class="ddata">Domingo · 15/11</span><span class="dsub">Sem atividade</span></summary><div class="dbody"><div class="blk"><h4>Descanso</h4><p>Feriado da Proclamação da República. Sem publicação e sem mensagens.</p></div></div></details><details class="day"><summary><span class="dnum">13</span><span class="ddata">Segunda · 16/11</span><span class="dsub">Medição do ciclo</span></summary><div class="dbody"><div class="blk"><h4>Fechamento</h4>
+<ul class="lst">
+<li>Exportar as métricas do LinkedIn do período.</li>
+<li>Rodar os indicadores da última seção.</li>
+<li>Definir o ciclo seguinte.</li>
+</ul></div></div></details></div></details><details class="sec" open><summary><span class="stit">Posições abertas</span></summary><div class="sbody">
+<div class="note">Quatro posições mapeadas, com currículo pronto ou com ajuste pequeno. Duas delas precisam de
+confirmação de nível antes do envio.</div>
+
+<h4>Compatíveis com o momento atual</h4>
+<table>
+<tr><th>Empresa e posição</th><th>Nível</th><th>Material</th></tr>
+<tr class="win"><td><b>Sírio-Liban&ecirc;s</b> — Analista Patologia Molecular Pleno, SP</td><td>Pleno</td><td>Currículo da Fagron, com ajuste de headline</td></tr>
+<tr class="win"><td><b>Roche</b> — Study Start Up Analyst, SP</td><td>Analista</td><td>Coordenação de Pesquisa Clínica, sem alteração</td></tr>
+</table>
+<p class="mini">A posição do Sírio-Libanês é a que mais se aproxima da formação: patologia, biologia molecular e nível pleno.</p>
+
+<h4 style="margin-top:16px">Confirmar o nível antes de enviar</h4>
+<table>
+<tr><th>Empresa e posição</th><th>O que verificar</th></tr>
+<tr><td><b>Teva</b> — Clinical Research Scientist II, SP</td><td>Se o nível II pressupõe atuação prévia na função dentro da indústria</td></tr>
+<tr><td><b>Daiichi Sankyo</b> — Especialista de Farmacovigilância, SP</td><td>Se exige experiência anterior em farmacovigilância</td></tr>
+<tr><td><b>Beeline Medicines</b> — Clinical Engagement Lead</td><td>Se &ldquo;Lead&rdquo; indica liderança de equipe ou atuação individual no país</td></tr>
+</table>
+
+<h4 style="margin-top:16px">Fora deste ciclo</h4>
+<p>Posições de gerência e de senioridade na função seguem mapeadas como referência de mercado, não como
+candidatura: GSK Gerente de Engajamento Clínico, Roche e Opella Medical Manager, Fundação Butantan Coordenador
+de Epidemiologia e Precision Medicine Group Senior Clinical Trial Manager.</p>
+</div></details><details class="sec" open><summary><span class="stit">Processos em andamento</span></summary><div class="sbody">
+<table>
+<tr><th>Empresa</th><th>Posição</th><th>Situação</th><th>Próximo passo</th></tr>
+<tr class="win"><td><b>Celltrion</b></td><td>Medical Science Liaison</td><td>Duas etapas definidas</td><td>Fit com o RH e entrevista científica com Alda Silva. Aguardar convite de agenda.</td></tr>
+<tr class="win"><td><b>AbbVie</b></td><td>MSL — Neurociência</td><td>Faixa alinhada em 29/10</td><td>Etapa do CE, com todos os candidatos juntos. Confirmar formato e data.</td></tr>
+<tr><td><b>UCB</b></td><td>MSL — Doenças Raras</td><td>Candidatura enviada</td><td>Contato com Mauro Amaral, gestor da área.</td></tr>
+<tr><td><b>Johnson &amp; Johnson</b></td><td>MSL I — Rio ou Porto Alegre</td><td>Em processo desde 21/10</td><td>Definir a disponibilidade para Porto Alegre. Confirmar o requisito de habilitação.</td></tr>
+<tr><td>ODC Life Sciences</td><td>Trial Engagement Specialist</td><td>Entrevista em 14/10</td><td>Último contato nesta semana.</td></tr>
+<tr><td>Gencell</td><td>MSL — Genômica</td><td>Entrevista em 17/09</td><td>Encerrar.</td></tr>
+</table>
+
+<div class="note"><b>Johnson &amp; Johnson.</b> A posição é a que Valéria Vianna ocupava, e a avaliação dela é que
+a necessidade está em Porto Alegre. Definir a disponibilidade para essa praça orienta o quanto investir no processo.</div>
+</div></details><details class="sec"><summary><span class="stit">Conteúdo do ciclo</span></summary><div class="sbody"><h4>Quinta, 05/11 — intercambialidade e confiança</h4><div class="valida">Sugestão de conteúdo. Validar antes da publicação.</div><div class="mtext"><p>A Anvisa atualizou em junho o entendimento sobre intercambialidade de biossimilares, pela Nota Técnica 60/2026. O país fechou 2025 com 67 biossimilares registrados e outros 52 em análise.</p><p>A norma resolve a pergunta regulatória. Ela não resolve a conversa no consultório.</p><p>Quando um serviço hesita em migrar um paciente estável, a reação comum é enviar mais evidência de comparabilidade. Funciona em parte dos casos. Em boa parte, não — porque o obstáculo ali não é informação, é confiança.</p><p>O efeito nocebo é o nome técnico disso: expectativa negativa gerando evento adverso relatado e descontinuação, sem diferença farmacológica que explique. É hoje uma das principais causas de interrupção após a troca, e é o tipo de barreira que mais dado não desarma.</p><p>Vale lembrar o que a evidência de comparabilidade é. O exercício começa na caracterização físico-química e funcional, passa por farmacocinética e só então chega ao estudo clínico, que entra em papel confirmatório, dentro de margem de equivalência definida previamente.</p><p>Passei quase dez anos padronizando ensaio em bancada. Uma coisa que se aprende ali é que resultado só significa alguma coisa quando se conhece o limite de detecção do método e a sua reprodutibilidade entre laboratórios. Comparar imunogenicidade entre dois produtos exige o mesmo ensaio aplicado aos dois braços.</p><p>Minha leitura é que a discussão sobre biossimilares no Brasil segue sendo tratada como um problema de divulgação de evidência, quando há tempo deixou de ser.</p><p><b>Para quem atua em Medical Affairs e em acesso: o que mudou na conversa com o prescritor depois da Nota Técnica 60/2026?</b></p><p>#MedicalAffairs #Biossimilares #Anvisa #AcessoASaude</p></div><div class="note mini">Quinta, 05/11, entre 9h e 11h.</div><h4 style="margin-top:16px">Segunda, 09/11 — o deslocamento do gargalo</h4><div class="valida">Sugestão de conteúdo. Validar antes da publicação.</div><div class="mtext"><p>A Anvisa publicou em 6 de outubro uma resolução autorizando petições de pesquisa clínica por decurso de prazo, mecanismo previsto na RDC 945/2024 e na Lei 14.874/2024, que permite o estudo seguir quando a agência não se manifesta no prazo de 90 dias úteis.</p><p>O marco legal foi desenhado para destravar o regulatório, e está destravando.</p><p>A consequência é menos confortável do que parece. Quando a aprovação deixa de ser o fator limitante, o gargalo não desaparece: ele se desloca para a capacidade do centro de ativar, recrutar e reter.</p><p>Em 2023 mapeei centros de referência em todas as regiões do país para uma plataforma nacional de ensaios clínicos. O que impedia um serviço com paciente elegível de avançar raramente era documentação em análise. Era estrutura física, fluxo assistencial interno, disponibilidade de equipe e processo administrativo da instituição.</p><p>Prazo regulatório é o problema que a norma sabe resolver. Capacidade instalada é o que permanece — e é o que define se o país vai disputar estudos de fase inicial, que exigem mais do centro, não menos.</p><p><b>Para quem atua em pesquisa clínica: com o prazo saindo da frente, qual desses fatores tem travado mais a ativação?</b></p><p>#PesquisaClinica #MedicalAffairs #Anvisa</p></div><div class="note mini">Segunda, 09/11, entre 9h e 11h.</div></div></details><details class="sec"><summary><span class="stit">Newsletter — quarta, 11/11</span></summary><div class="sbody"><div class="valida">Sugestão de conteúdo. Validar antes da publicação.</div><div class="mtext"><p><b>As quatro barreiras</b></p><p>Quando um centro com paciente elegível não avança, a primeira hipótese costuma ser falta de informação. Envia-se mais material, marca-se mais uma visita, repete-se o racional científico.</p><p>Resolve uma parte dos casos. Uma parte pequena.</p><p>Em 2023 coordenei a implantação da primeira plataforma digital nacional de ensaios clínicos do país, dentro de uma sociedade médica. Passei a maior parte daqueles meses tentando entender por que alguns serviços não avançavam. Encontrei quatro obstáculos distintos, e cada um responde a um argumento diferente.</p><p><b>Estrutura.</b> Falta equipamento, leito, farmácia, condição de armazenamento. É o mais simples de diagnosticar e o mais difícil de resolver, porque depende de investimento que não está com quem atende.</p><p><b>Fluxo assistencial interno.</b> O paciente existe no serviço, mas não chega a quem poderia incluí-lo. O obstáculo é o percurso dentro da instituição. O que destrava não é convencer o médico, é desenhar o caminho junto com ele.</p><p><b>Disponibilidade de equipe.</b> Há interesse e não há tempo. É o caso que mais se confunde com adesão. Mais demanda sem mais estrutura não se converte em entrega.</p><p><b>Processo administrativo.</b> Contrato, orçamento, jurídico, aprovação interna. O obstáculo não é clínico e quase nunca está com o médico.</p><p>O custo de errar o diagnóstico não é apenas o tempo. É que a visita seguinte chega repetindo o mesmo argumento, e a relação se desgasta.</p><p>Classificar antes de argumentar muda o que se leva para a conversa e, principalmente, para quem se leva: três dos quatro obstáculos não se resolvem com o médico sozinho.</p><p>A mesma estrutura descreve a hesitação em adotar um biossimilar, a demora em incorporar um exame ao fluxo de diagnóstico e a resistência a mudar uma conduta estabelecida.</p><p><b>Para quem atua em campo: qual desses quatro vocês identificam com mais frequência?</b></p></div><div class="note mini">Quarta, 11/11, entre 9h e 11h. É a peça mais densa do ciclo.</div></div></details><details class="sec"><summary><span class="stit">Modelos de mensagem</span></summary><div class="sbody"><h4>Mauro Amaral — UCB</h4><div class="mtext"><p>Oi, Mauro, tudo bem?</p><p>Encontrei o seu perfil buscando conhecer os profissionais responsáveis pela posição de MSL de Doenças Raras que vi aberta na UCB. Me candidatei à vaga.</p><p>Minha base é PhD em Patologia e Biologia Molecular, com quase uma década de bancada em imunologia e diagnóstico. Em 2023 coordenei, dentro da Academia Brasileira de Neurologia, a implantação da primeira plataforma digital nacional de ensaios clínicos — mapeamento de centros de referência em neurologia em todas as regiões e relacionamento direto com neurologistas e investigadores.</p><p>Pelo que vi do seu escopo, relacionamento com sociedade médica é parte central do trabalho. É exatamente de onde eu venho.</p><p>Olhando para a tua trajetória, acredito que você tem muito a contribuir com o meu momento. Caso tenha disponibilidade nos próximos dias, podemos marcar uma call — seria muito bom te ouvir.</p><p>Já lhe agradeço pela atenção e contribuição.</p></div><h4 style="margin-top:16px">Marina — AbbVie</h4><div class="mtext"><p>Oi, Marina!</p><p>Só para eu me organizar: a etapa do CE envolve apresentação de case ou é entrevista? E você já tem uma previsão de data?</p></div><h4 style="margin-top:16px">Par de função</h4><div class="mtext"><p>Oi, [Nome], tudo bem?</p><p>[Reconhecimento do contexto — a atuação em neurologia e raras, no caso da Christine; o curso que fizeram juntas, no caso da Gabriele.]</p><p>Sigo em transição para Medical Affairs. Minha base é PhD em Patologia e Biologia Molecular e a coordenação da plataforma nacional de ensaios clínicos na Academia Brasileira de Neurologia.</p><p>Queria te ouvir sobre como é a atuação aí na prática e como a área está estruturada.</p><p>Se tiver uma janela nos próximos dias, seria muito bom conversar. Tenho bastante flexibilidade, é só me dizer o que funciona melhor para você.</p><p>Um abraço!</p></div></div></details><details class="sec"><summary><span class="stit">Leitura de mercado</span></summary><div class="sbody">
+<h4>Biossimilares</h4>
+<ul class="lst">
+<li>A Anvisa publicou em 11 de junho de 2026 a <b>Nota Técnica 60/2026</b>, atualizando o entendimento sobre intercambialidade.</li>
+<li>O país fechou 2025 com <b>67 biossimilares registrados</b> e outros 52 em análise.</li>
+<li>O <b>GEDIIB</b> reuniu-se com a Celltrion para organizar a entrada de biossimilares no SUS, com atenção à troca entre originador e biossimilar.</li>
+</ul>
+<p class="mini"><a href="https://gabionline.net/policies-legislation/anvisa-updates-understanding-on-biosimilar-interchangeability" target="_blank">Anvisa e intercambialidade ↗</a> · <a href="https://gediib.org.br/noticias/biossimilares-no-sus-gediib-reune-se-com-a-empresa-celltrion-para-organizar-e-adequar-este-momento/" target="_blank">GEDIIB e Celltrion ↗</a></p>
+
+<h4 style="margin-top:14px">Pesquisa clínica</h4>
+<ul class="lst">
+<li>Em 6 de outubro a Anvisa autorizou petições de pesquisa clínica <b>por decurso de prazo</b>, com base na RDC 945/2024 e na Lei 14.874/2024.</li>
+<li>O prazo regulatório deixa de ser o principal fator limitante. A capacidade instalada do centro passa a ser.</li>
+</ul>
+
+<div class="note">Os fatos desta seção sustentam as publicações do ciclo e as conversas com quem atua na área.</div>
+</div></details><details class="sec"><summary><span class="stit">Cuidados de publicação</span></summary><div class="sbody">
+<p>Com cinco processos em andamento, cada publicação é lida por quem decide. As três peças do ciclo tratam de
+método e não nomeiam produto, molécula ou companhia.</p>
+<p><b>Fora:</b> nomear produto, molécula, marca ou companhia; comentar dado de estudo de produto específico;
+avaliação genérica sobre eficácia; crítica a prática clínica ou especialidade; conteúdo sobre a própria busca
+por recolocação; menção a processo em andamento.</p>
+<p><b>Dentro:</b> método e não opinião; conceito técnico transferível entre áreas terapêuticas; pergunta dirigida
+a quem tem repertório para responder; primeira pessoa sobre a própria prática.</p>
+</div></details><details class="sec"><summary><span class="stit">O que medir em 16/11</span></summary><div class="sbody">
+<table>
+<tr><th>Indicador</th><th>Referência</th><th>Em 16/11</th></tr>
+<tr class="win"><td>Etapas da Celltrion concluídas</td><td>duas agendadas</td><td>Fit e científica realizadas</td></tr>
+<tr class="win"><td>AbbVie — etapa do CE</td><td>formato e data em aberto</td><td>Definidos</td></tr>
+<tr><td>Candidaturas enviadas</td><td>—</td><td>Duas confirmadas e duas avaliadas quanto ao nível</td></tr>
+<tr><td>Conversas realizadas</td><td>2 no ciclo anterior</td><td>Mauro, Christine, Carla, Gabriele, Valéria e Roger</td></tr>
+<tr class="win"><td>MSL no público alcançado</td><td>3%</td><td>Aproximar dos 11% já presentes entre os seguidores</td></tr>
+<tr><td>Seguidores</td><td>2.084</td><td>Acompanhar a composição, não o total</td></tr>
+<tr><td>Publicações</td><td>—</td><td>Três: 05/11, 09/11 e 11/11</td></tr>
+<tr><td>Disponibilidade para Porto Alegre</td><td>em aberto</td><td>Definida</td></tr>
+</table>
+</div></details>
+
+<footer><span class="l">Consultoria VM.K · Carreira &amp; Liderança</span><span class="r">Luciana Bonome</span></footer>
+</div>
+<script>
+(function(){var K="luciana-plano-04nov";
+var s=JSON.parse(localStorage.getItem(K)||"{}");
+document.querySelectorAll(".ck input").forEach(function(c,i){
+  if(s[i])c.checked=true;
+  c.addEventListener("change",function(){s[i]=c.checked;localStorage.setItem(K,JSON.stringify(s));});
+});})();
+</script>
+</body></html>
