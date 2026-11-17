@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plano de ação · 23 de novembro a 6 de dezembro · Luciana Bonome</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--navy:#0B1733;--navy3:#2A3E6C;
+--terra:#B8624A;--gold:#C9A353;
+--marfim:#FBF8F2;--areia:#F5EEE0;
+--ink:#1C1C1C;--mut:#8A8578;--lin:#E8E1D6;
+--disp:"Cormorant Garamond",Georgia,serif;
+--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+--hand:"Caveat",cursive;}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:300 15px/1.75 var(--sans);background:var(--marfim)}
+.wrap{max-width:780px;margin:0 auto;padding:0 28px 110px}
+
+.topbar{display:flex;justify-content:space-between;align-items:baseline;padding:44px 0 0;
+font:400 10px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--mut)}
+.topbar .r{color:var(--terra)}
+
+.eyebrow{display:flex;align-items:center;gap:14px;margin:72px 0 18px;
+font:400 10px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--terra)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--terra);flex:none}
+
+h1{font:400 46px/1.12 var(--disp);color:var(--navy);margin:0 0 14px;letter-spacing:-.5px}
+h1 em{font-style:italic;color:var(--terra)}
+.lead{font:400 17px/1.6 var(--disp);color:var(--navy3);margin:0;font-style:italic}
+.meta{font:400 10px/1.5 var(--sans);letter-spacing:.2em;color:var(--mut);margin-top:16px;text-transform:uppercase}
+.hand{font:500 20px/1.2 var(--hand);color:var(--terra);display:inline-block;transform:rotate(-2deg);margin:26px 0 0}
+
+details.sec{border-top:1px solid var(--lin);margin:0}
+details.sec:first-of-type{margin-top:64px}
+details.sec>summary{cursor:pointer;padding:26px 0 22px;list-style:none;
+font:500 23px/1.25 var(--disp);color:var(--navy);display:flex;align-items:baseline;gap:13px}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::before{content:"◆";color:var(--terra);font-size:7px;transition:transform .2s;flex:none;position:relative;top:-5px}
+details.sec[open]>summary::before{transform:rotate(45deg)}
+details.sec>summary:hover{color:var(--terra)}
+.sbody{padding:0 0 42px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:30px 26px;margin:6px 0 46px}
+.card{}
+.cnum{font:400 42px/1 var(--disp);color:var(--navy)}
+.card.win .cnum{color:var(--terra)}
+.clab{font:400 9.5px/1.6 var(--sans);letter-spacing:.17em;text-transform:uppercase;color:var(--mut);margin-top:9px}
+.clab span{display:block;text-transform:none;letter-spacing:.02em;opacity:.8}
+
+.note{border-left:1px solid var(--terra);padding:2px 0 2px 18px;margin:24px 0;font-size:14.5px;color:#3a3a38}
+.note.win{border-left-color:var(--gold)}
+.note.alerta{border-left-color:var(--terra)}
+
+table{width:100%;border-collapse:collapse;margin:22px 0;font-size:13.5px}
+th{text-align:left;padding:0 14px 10px 0;border-bottom:1px solid var(--navy);color:var(--navy);
+font:500 9.5px/1.4 var(--sans);letter-spacing:.17em;text-transform:uppercase}
+td{padding:13px 14px 13px 0;border-bottom:1px solid var(--lin);vertical-align:top}
+tr.win td{color:var(--navy)}
+.mini{font-size:11.5px;color:var(--mut)}
+a{color:var(--terra);text-decoration:none;border-bottom:1px solid rgba(184,98,74,.28)}
+a:hover{border-bottom-color:var(--terra)}
+
+details.day{border-bottom:1px solid var(--lin)}
+details.day.rest{opacity:.5}
+details.day>summary{cursor:pointer;padding:17px 0;display:flex;align-items:baseline;gap:16px;list-style:none}
+details.day>summary::-webkit-details-marker{display:none}
+details.day>summary:hover .ddata{color:var(--terra)}
+.dnum{color:var(--gold);font:400 11px/1 var(--sans);letter-spacing:.1em;flex:none;width:16px}
+.ddata{font:500 16px/1.2 var(--disp);color:var(--navy);letter-spacing:.2px}
+.dsub{color:var(--mut);font-size:12.5px;font-weight:300}
+.dbody{padding:2px 0 26px 32px}
+
+.blk{margin:22px 0}
+.blk.win{}
+h4{font:400 9.5px/1.4 var(--sans);letter-spacing:.19em;text-transform:uppercase;color:var(--terra);margin:0 0 11px}
+.blk p{margin:0 0 9px;font-size:13.8px}
+ul.lst{margin:0;padding-left:0;list-style:none}
+ul.lst li{font-size:13.8px;margin-bottom:9px;padding-left:18px;position:relative}
+ul.lst li::before{content:"◆";position:absolute;left:0;top:0;color:var(--terra);font-size:6px;line-height:2.9}
+
+.ck{display:flex;gap:11px;align-items:flex-start;padding:7px 0;font-size:13.8px;cursor:pointer}
+.ck input{margin-top:4px;width:13px;height:13px;flex:none;accent-color:var(--terra)}
+.ck input:checked+span{opacity:.38;text-decoration:line-through}
+
+.valida{padding:0 0 14px;margin:0 0 4px;
+font:400 9.5px/1.5 var(--sans);letter-spacing:.17em;text-transform:uppercase;color:var(--gold)}
+.mtext{border-left:1px solid var(--lin);padding:4px 0 4px 20px;font-size:14.5px;color:#3a3a38}
+.mtext p{margin:0 0 11px}
+.mtext p:last-child{margin-bottom:0}
+
+footer{margin-top:76px;padding-top:22px;border-top:1px solid var(--lin);display:flex;justify-content:space-between;
+font:400 9.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+footer .r{color:var(--terra)}
+@media(max-width:620px){.wrap{padding:0 20px 80px}h1{font-size:33px}.dbody{padding-left:0}}
+</style></head><body><div class="wrap">
+
+<div class="topbar"><span class="l">Karen Montagner</span><span class="r">Plano · 23 Nov–06 Dez</span></div>
+
+<div class="eyebrow">Programa de Evolução Contínua</div>
+<h1>Plano de ação · <em>23 de novembro a 6 de dezembro</em></h1>
+<div class="lead">Luciana Bonome, PhD</div>
+<div class="meta">Consultoria VM.K &nbsp;·&nbsp; ciclo de 23/11 a 06/12 de 2026</div>
+
+<details class="sec" open><summary><span class="stit">1 · Onde você chegou</span></summary><div class="sbody">
+<div class="cards">
+  <div class="card win"><div class="cnum">10</div><div class="clab">processos abertos<br>hoje</div></div>
+  <div class="card win"><div class="cnum">5</div><div class="clab">candidaturas enviadas<br>nas últimas duas semanas</div></div>
+  <div class="card win"><div class="cnum">1</div><div class="clab">conversa agendada<br><span>Sérgio Amaro, GSK</span></div></div>
+  <div class="card"><div class="cnum">2</div><div class="clab">conversas de networking<br>já realizadas</div></div>
+  <div class="card"><div class="cnum">2.084</div><div class="clab">seguidores no LinkedIn<br><span>11% são MSL</span></div></div>
+  <div class="card"><div class="cnum">574</div><div class="clab">visualizações do conteúdo<br><span>386 pessoas alcançadas</span></div></div>
+</div>
+
+<div class="note win"><strong>Celltrion é o processo mais adiantado do funil.</strong> Entrevista com a gerente médica em 16/11, aprovada, e apresentação de caso em 19/11. O ciclo começa com esse desfecho pendente.</div>
+
+<h4>Agenda dos próximos dias</h4>
+<table>
+<tr><th>Quando</th><th>O quê</th><th>Com quem</th></tr>
+<tr class="win"><td><strong>Pendente</strong></td><td>Desfecho da apresentação de caso de 19/11</td><td>Celltrion, área médica</td></tr>
+<tr><td>Semana de 30/11</td><td>Call de networking — a confirmar data</td><td>Sérgio Amaro Filho, MSL Head da GSK</td></tr>
+<tr><td>A confirmar</td><td>Conversa sobre o que diferencia um profissional da área médica</td><td>Daniela Ierardi</td></tr>
+<tr><td>A confirmar</td><td>Conversas abertas, aguardando retorno</td><td>Marcella Fonseca e Anna Claudia, Boehringer · Bruno Salu, Pint Pharma</td></tr>
+</table>
+
+<h4>Meta dos próximos catorze dias</h4>
+<ul class="lst">
+  <li><strong>Fechar a Celltrion</strong> — obter o desfecho do caso de 19/11 e, se houver etapa seguinte, entrar nela preparada.</li>
+  <li><strong>Três candidaturas novas</strong>, todas com nível verificado no corpo do anúncio.</li>
+  <li><strong>Seis conversas novas abertas</strong> — pessoa nomeada, nas companhias onde há processo vivo ou interesse declarado.</li>
+  <li><strong>Duas conversas realizadas</strong> — não abertas: realizadas.</li>
+  <li><strong>Três publicações</strong> e uma newsletter, dentro da janela de 9h às 11h.</li>
+  <li><strong>Aproximar audiência e alcance</strong> — hoje 11% da audiência é MSL e só 3% do alcance do conteúdo chega nela.</li>
+</ul>
+
+<div class="note">Os números de seguidores e visualizações são do recorte de 20 a 26 de outubro, o último exportado. Baixar o relatório atualizado no primeiro dia do ciclo.</div>
+</div></details><details class="sec" open><summary><span class="stit">2 · Plano de ação — catorze dias</span></summary><div class="sbody"><div class="note">Conteúdo, busca de vagas e networking. Cada item tem caixa de marcação e o progresso fica salvo neste navegador.</div><details class="day"><summary><span class="dnum">1</span><span class="ddata">Segunda, 23/11</span><span class="dsub">vagas · Lívia Gamba · publicação</span></summary><div class="dbody"><div class="blk"><h4>Busca de vagas</h4><label class="ck"><input type="checkbox"><span>Enviar candidatura à <strong>AbbVie — MSL Onco/Hematologia, Curitiba ou Porto Alegre</strong>, se a decisão sobre mudança de cidade estiver tomada. Detalhe na seção <em>Posições abertas</em>.</span></label><label class="ck"><input type="checkbox"><span>Verificar o nível da <strong>AbbVie — MSL Onco/Hematologia, Rio de Janeiro</strong> antes de qualquer envio.</span></label></div><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Fernanda Gomiero, MD — Senior Medical Manager de Hematologia, Johnson &amp; Johnson.</strong> Assina as posições de hematologia da companhia onde você tem candidatura parada. Primeira abordagem.</span></label><label class="ck"><input type="checkbox"><span>Acompanhamento: <strong>Lívia Gamba, Boehringer</strong> — confirmar se a publicação de DPI de 16/11 é a mesma requisição ou uma nova abertura.</span></label></div><div class="blk"><h4>Sugestão de conteúdo — 9h às 11h</h4><div class="valida">Sugestão de conteúdo. Muito importante que você, a especialista, valide antes de publicar.</div><div class="mtext"><p><strong>Imunogenicidade e o método que produz o número.</strong> Tese: uma taxa de imunogenicidade só significa alguma coisa quando se sabe como foi medida — tolerância ao fármaco do ensaio, momento da coleta e ponto de corte mudam o número antes de qualquer diferença entre moléculas. Fechar com pergunta dirigida a quem está em campo.</p></div></div></div></details><details class="day"><summary><span class="dnum">2</span><span class="ddata">Terça, 24/11</span><span class="dsub">Servier · Celltrion</span></summary><div class="dbody"><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Mapear a área médica da Servier no Brasil.</strong> Identificar quem responde por oncologia e abordar uma pessoa. A candidatura foi enviada e não tem rosto do outro lado.</span></label><label class="ck"><input type="checkbox"><span>Acompanhamento: <strong>Alda Silva, Celltrion</strong> — se até aqui não houver retorno sobre o caso de 19/11, escrever retomando um ponto específico da apresentação.</span></label></div></div></details><details class="day"><summary><span class="dnum">3</span><span class="ddata">Quarta, 25/11</span><span class="dsub">Boehringer · publicação</span></summary><div class="dbody"><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Bianca Mariani Gonçalves, Eli Lilly.</strong> Ofereceu indicação em maio e a conversa nunca foi retomada. Reabrir.</span></label><label class="ck"><input type="checkbox"><span>Acompanhamento: <strong>Marcella Fonseca</strong> e <strong>Anna Claudia</strong>, Boehringer — se responderam, propor dois dias concretos; se não, não insistir nesta semana.</span></label></div><div class="blk"><h4>Sugestão de conteúdo — 9h às 11h</h4><div class="valida">Sugestão de conteúdo. Muito importante que você, a especialista, valide antes de publicar.</div><div class="mtext"><p><strong>Onde o tempo se perde em doença de baixa prevalência.</strong> Tese: o tempo que mais pesa raramente é o do tratamento, é o do encaminhamento que não acontece. Desenvolver a distinção entre quatro barreiras — estrutura, fluxo assistencial interno, capacidade diagnóstica da equipe e processo administrativo. Fechar perguntando qual delas trava mais.</p></div></div></div></details><details class="day"><summary><span class="dnum">4</span><span class="ddata">Quinta, 26/11</span><span class="dsub">Thermo Fisher · revisão do funil</span></summary><div class="dbody"><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Abordar uma pessoa da área médica da Thermo Fisher.</strong> A candidatura de informação médica está sem rosto do outro lado.</span></label></div><div class="blk"><h4>Busca de vagas</h4><label class="ck"><input type="checkbox"><span>Revisar as candidaturas que passaram de dez dias sem retorno e marcar quais precisam de uma pessoa, não de um portal.</span></label></div></div></details><details class="day"><summary><span class="dnum">5</span><span class="ddata">Sexta, 27/11</span><span class="dsub">busca ativa · Sérgio Amaro · newsletter</span></summary><div class="dbody"><div class="blk"><h4>Busca de vagas — 45 minutos</h4><label class="ck"><input type="checkbox"><span><strong>Medical Science Liaison</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span><strong>Medical Affairs</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=%22Medical%20Affairs%22&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a> pega analista, especialista e pleno.</span></label><label class="ck"><input type="checkbox"><span><strong>Informação médica</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=%22informa%C3%A7%C3%A3o%20m%C3%A9dica%22%20OR%20%22medical%20information%22&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span><strong>Doenças raras</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=MSL%20OR%20%22medical%20affairs%22%20%22doen%C3%A7as%20raras%22&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span><strong>Comunicação científica</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=%22comunica%C3%A7%C3%A3o%20cient%C3%ADfica%22%20OR%20%22medical%20writer%22&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span>Em cada anúncio, ler a linha de experiência antes de qualquer outra coisa. Título com nível I não garante nível de entrada.</span></label><label class="ck"><input type="checkbox"><span>Revisar a newsletter da Gabrielle Laporte e separar o que tiver aderência de nível.</span></label></div><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Mapear MSL ou gestor médico da PTC Therapeutics no Brasil.</strong> O anúncio exige experiência prévia em doenças raras na indústria — ali a porta é pessoa, não portal.</span></label><label class="ck"><input type="checkbox"><span>Acompanhamento: <strong>Sérgio Amaro Filho, GSK</strong> — se a call ainda não tiver data, devolver com janelas concretas para a semana de 30/11.</span></label></div><div class="blk"><h4>Sugestão de conteúdo — newsletter</h4><div class="valida">Sugestão de conteúdo. Muito importante que você, a especialista, valide antes de publicar.</div><div class="mtext"><p><strong>O que um resultado não significativo diz, e o que ele não diz, em população restrita.</strong> Três pontos: poder estatístico e o que o intervalo de confiança revela que o valor de p esconde; validação do desfecho substituto naquela doença específica; e a diferença entre subgrupo que testa hipótese e subgrupo que gera hipótese. Fechar com: a pergunta não é se o estudo foi positivo, é o que ele tinha condição de detectar.</p></div></div></div></details><details class="day rest"><summary><span class="dnum">6</span><span class="ddata">Sábado, 28/11</span><span class="dsub">leitura dirigida</span></summary><div class="dbody"><div class="blk"><h4>Uma hora, sem obrigação de produzir</h4><div class="mtext"><p>Interpretação de estudo em amostra pequena: desfecho substituto, poder estatístico e o que uma diferença não significativa diz.</p></div></div></div></details><details class="day rest"><summary><span class="dnum">7</span><span class="ddata">Domingo, 29/11</span><span class="dsub">descanso</span></summary><div class="dbody"><div class="blk"><h4>Sem atividade</h4><div class="mtext"><p>Zero LinkedIn, zero candidatura, zero leitura técnica.</p></div></div></div></details><details class="day"><summary><span class="dnum">8</span><span class="ddata">Segunda, 30/11</span><span class="dsub">vagas · GSK · publicação</span></summary><div class="dbody"><div class="blk"><h4>Busca de vagas</h4><label class="ck"><input type="checkbox"><span>Trazer para a lista as posições levantadas na sexta que tiverem nível verificado.</span></label><label class="ck"><input type="checkbox"><span>Reavaliar a decisão sobre Curitiba e Porto Alegre, se ainda estiver aberta.</span></label></div><div class="blk"><h4>Networking — conversa realizada</h4><label class="ck"><input type="checkbox"><span><strong>Sérgio Amaro Filho, GSK.</strong> Call. A pergunta que importa: se, na régua da GSK, repertório diagnóstico em hematologia — citometria de fluxo e imunofenotipagem — conta como experiência na área terapêutica. A resposta decide se vale enviar para a posição de hematologia que eles abriram.</span></label></div><div class="blk"><h4>Sugestão de conteúdo — 9h às 11h</h4><div class="valida">Sugestão de conteúdo. Muito importante que você, a especialista, valide antes de publicar.</div><div class="mtext"><p><strong>Reprodutibilidade entre centros.</strong> Tese: um resultado só é informação quando significa a mesma coisa em serviços diferentes. Desenvolver padronização de ensaio, limite de detecção e controle de qualidade analítica como condição para comparar dados — e o que isso implica para estudo multicêntrico e para diretriz.</p></div></div></div></details><details class="day"><summary><span class="dnum">9</span><span class="ddata">Terça, 01/12</span><span class="dsub">Pint Pharma</span></summary><div class="dbody"><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Débora Pupo, BeOne Medicines.</strong> Irmã de amiga de infância, dentro de uma companhia onde há candidatura enviada. A conversa mais fácil de abrir do funil inteiro, e ainda não aconteceu.</span></label><label class="ck"><input type="checkbox"><span>Acompanhamento: <strong>Bruno Salu, Pint Pharma</strong> — se respondeu, propor dias concretos; se não, deixar maturar.</span></label></div></div></details><details class="day"><summary><span class="dnum">10</span><span class="ddata">Quarta, 02/12</span><span class="dsub">neurologia e doenças raras · publicação</span></summary><div class="dbody"><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Mauro Amaral, UCB.</strong> Medical Strategy and Field Lead de neurologia e doenças raras. É a abordagem mais atrasada do funil e a de maior afinidade técnica com o seu perfil.</span></label><label class="ck"><input type="checkbox"><span>Acompanhamento: <strong>Valéria Vianna, AbbVie</strong> — retomada leve, sem pedir que interceda.</span></label></div><div class="blk"><h4>Sugestão de conteúdo — 9h às 11h</h4><div class="valida">Sugestão de conteúdo. Muito importante que você, a especialista, valide antes de publicar.</div><div class="mtext"><p>Sem publicação própria. Comentário técnico em publicação de terceiro, dirigido a quem tem repertório para responder. Comentar bem rende mais do que publicar morno.</p></div></div></div></details><details class="day"><summary><span class="dnum">11</span><span class="ddata">Quinta, 03/12</span><span class="dsub">Daniela Ierardi · follow-up</span></summary><div class="dbody"><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Duas pessoas novas da comunidade de MSL</strong>, escolhidas pelo que publicaram nas últimas semanas — não por cargo. Abordagem a partir do conteúdo delas.</span></label><label class="ck"><input type="checkbox"><span>Acompanhamento: <strong>Daniela Ierardi</strong> — se a conversa já aconteceu, mensagem retomando um ponto dela.</span></label></div><div class="blk"><h4>Busca de vagas</h4><label class="ck"><input type="checkbox"><span>Revisar as candidaturas que passaram de dez dias sem retorno e, para cada uma, identificar uma pessoa da área médica — não do RH.</span></label></div></div></details><details class="day"><summary><span class="dnum">12</span><span class="ddata">Sexta, 04/12</span><span class="dsub">busca ativa · fechamento</span></summary><div class="dbody"><div class="blk"><h4>Busca de vagas — 45 minutos</h4><label class="ck"><input type="checkbox"><span><strong>Medical Science Liaison</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span><strong>Medical Affairs</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=%22Medical%20Affairs%22&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a> pega analista, especialista e pleno.</span></label><label class="ck"><input type="checkbox"><span><strong>Informação médica</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=%22informa%C3%A7%C3%A3o%20m%C3%A9dica%22%20OR%20%22medical%20information%22&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span><strong>Doenças raras</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=MSL%20OR%20%22medical%20affairs%22%20%22doen%C3%A7as%20raras%22&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span><strong>Comunicação científica</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=%22comunica%C3%A7%C3%A3o%20cient%C3%ADfica%22%20OR%20%22medical%20writer%22&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span>Em cada anúncio, ler a linha de experiência antes de qualquer outra coisa. Título com nível I não garante nível de entrada.</span></label><label class="ck"><input type="checkbox"><span>Revisar a newsletter da Gabrielle Laporte e separar o que tiver aderência de nível.</span></label></div><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Gabriele, Pfizer.</strong> Conversa aberta em ciclos anteriores e nunca retomada. Reabrir.</span></label><label class="ck"><input type="checkbox"><span>Fechar o ciclo com uma abordagem nova em uma companhia ainda sem contato: <strong>Ipsen, Novo Nordisk ou Boehringer em outra linha</strong>.</span></label></div><div class="blk"><h4>Fechamento do ciclo</h4><label class="ck"><input type="checkbox"><span>Baixar o relatório de analytics do LinkedIn e comparar com o recorte de outubro.</span></label><label class="ck"><input type="checkbox"><span>Atualizar a planilha com tudo que mudou nas duas semanas.</span></label></div></div></details><details class="day rest"><summary><span class="dnum">13</span><span class="ddata">Sábado, 05/12</span><span class="dsub">leitura dirigida</span></summary><div class="dbody"><div class="blk"><h4>Uma hora</h4><div class="mtext"><p>Acompanhamento de congresso ou publicação recente na área terapêutica de um dos processos vivos.</p></div></div></div></details><details class="day rest"><summary><span class="dnum">14</span><span class="ddata">Domingo, 06/12</span><span class="dsub">balanço</span></summary><div class="dbody"><div class="blk"><h4>Dez minutos, no fim do dia</h4><div class="mtext"><p>O que avançou, o que travou e o que depende de outra pessoa.</p></div></div></div></details></div></details><details class="sec" open><summary><span class="stit">3 · Posições abertas</span></summary><div class="sbody">
+<div class="note">Todas as posições abaixo tiveram a linha de experiência lida no anúncio. A coluna de leitura diz o que o texto exige, não o que o título sugere.</div>
+<table>
+<tr><th>Posição</th><th>Base</th><th>Leitura do requisito</th></tr>
+<tr class="win"><td><strong>AbbVie</strong> — MSL Onco/Hematologia<br><span class="mini"><a href="https://www.linkedin.com/jobs/view/4488072791/" target="_blank">Curitiba ↗</a> · <a href="https://www.linkedin.com/jobs/view/4488096024/" target="_blank">Porto Alegre ↗</a></span></td><td>Curitiba ou Porto Alegre</td><td><strong>Enviar.</strong> Não exige atuação prévia como MSL. Pede mestrado e/ou doutorado, pesquisa e ensino. Hematologia é diferencial. Depende da decisão sobre mudança de cidade.</td></tr>
+<tr><td><strong>AbbVie</strong> — MSL Onco/Hematologia<br><span class="mini"><a href="https://www.linkedin.com/jobs/view/4490774213/" target="_blank">ver vaga ↗</a></span></td><td>Rio de Janeiro</td><td><strong>Confirmar nível antes de enviar.</strong> As requisições de Campinas, BH e Brasília exigem atuação prévia como MSL; a de Curitiba e Porto Alegre não. Esta ainda não foi lida.</td></tr>
+<tr><td><strong>GSK</strong> — Gerente Médico Científico (MSL), Hematologia<br><span class="mini"><a href="https://www.linkedin.com/jobs/view/4490142925/" target="_blank">ver vaga ↗</a></span></td><td>SP, RJ ou BH</td><td><strong>Levar para a conversa com o Sérgio Amaro Filho</strong>, antes de enviar. Pede formação avançada, preferencialmente doutorado, e experiência comprovada em hematologia. A sua é de bancada — é ele quem pode dizer se conta.</td></tr>
+<tr><td><strong>Boehringer</strong> — MSL Doenças Pulmonares Intersticiais<br><span class="mini"><a href="https://www.linkedin.com/jobs/view/4490119971/" target="_blank">ver vaga ↗</a></span></td><td>São Paulo</td><td><strong>Já enviada</strong> na requisição anterior. Republicada em 16/11 — confirmar com a Lívia se é a mesma ou uma nova antes de reenviar.</td></tr>
+</table>
+
+<h4>Verificadas e fora de nível neste ciclo</h4>
+<table>
+<tr><th>Posição</th><th>Por quê</th></tr>
+<tr><td><strong>Boehringer</strong> — MSL I Região Sudeste e MSL I Região Sul</td><td>Apesar do nível I no título, exigem <strong>experiência prévia como MSL</strong> e atuação em obesidade, endocrinologia, diabetes, cardiometabolismo ou hepatologia.</td></tr>
+<tr><td><strong>argenx</strong> — Medical Science Liaison, São Paulo</td><td>Exige <em>significant field-based experience in the biopharmaceutical industry in medical affairs</em>. O eixo terapêutico seria ideal — neurologia, imunologia e doenças raras —, mas o requisito é de campo.</td></tr>
+<tr><td><strong>J&amp;J</strong> — Senior MSL II, Mieloma Múltiplo</td><td>Nível sênior II.</td></tr>
+<tr><td><strong>AstraZeneca</strong> — MSL Sr. e Senior Medical Manager, Cell Therapy</td><td>Nível sênior.</td></tr>
+<tr><td><strong>GSK</strong> — Pipeline MSL Sr., Hepatologia</td><td>Nível sênior.</td></tr>
+<tr><td><strong>Pint Pharma</strong> — Head Medical Affairs Onco/Hemato</td><td>Liderança de área. É a cadeira acima da posição à qual você se candidatou.</td></tr>
+<tr><td><strong>Novo Nordisk</strong> — Medical Manager II · <strong>Amplity</strong> — Medical Science Manager LATAM</td><td>Gerência.</td></tr>
+</table>
+</div></details><details class="sec" open><summary><span class="stit">4 · Processos em andamento</span></summary><div class="sbody">
+<table>
+<tr><th>Companhia</th><th>Onde está</th><th>Próximo passo</th></tr>
+<tr class="win"><td><strong>Celltrion</strong></td><td>Aprovada na entrevista com a gerente médica em 16/11. Caso apresentado em <strong>19/11</strong>. Aguardando desfecho.</td></tr>
+<tr><td><strong>Boehringer</strong> — DPI</td><td>Candidatura enviada. Currículo geral entregue à Lívia Gamba para distribuição interna.</td><td>Confirmar se a publicação de 16/11 é nova requisição. Conversas com Marcella e Anna em aberto.</td></tr>
+<tr><td><strong>Pint Pharma</strong></td><td>Candidatura enviada. Conversa aberta com o Bruno Salu, Medical Manager e MSL.</td><td>Aguardar resposta. Se vier, propor dias concretos.</td></tr>
+<tr><td><strong>Servier</strong></td><td>Candidatura enviada — oncologia, São Paulo.</td><td>Mapear quem responde pela área médica de oncologia.</td></tr>
+<tr><td><strong>PTC Therapeutics</strong></td><td>Candidatura enviada — doenças raras, remoto.</td><td>O anúncio exige experiência em doenças raras na indústria. A porta aqui é pessoa, não portal.</td></tr>
+<tr><td><strong>Thermo Fisher</strong></td><td>Candidatura enviada — informação médica, São Paulo.</td><td>Considerar enviar também à posição de Specialist I, um degrau acima na mesma operação.</td></tr>
+<tr><td><strong>AbbVie</strong></td><td>Entrevista com a gestora em 25/09. Faixa salarial alinhada com a Marina. Mensagem de reiteração enviada.</td><td>Aguardar. Há posições de onco-hematologia abertas — decidir se entram na conversa.</td></tr>
+<tr><td><strong>UCB</strong></td><td>Candidatura enviada. Mensagem ao Mauro Amaral ainda pendente.</td><td>Enviar em 02/12.</td></tr>
+<tr><td><strong>J&amp;J</strong> — MSL I</td><td>Candidatura enviada.</td><td>Sem retorno. Monitorar.</td></tr>
+<tr><td><strong>BeOne Medicines</strong></td><td>Candidatura enviada — São Paulo e Sul, remoto.</td><td>Sem retorno. Monitorar.</td></tr>
+</table>
+</div></details><details class="sec"><summary><span class="stit">5 · Leitura de mercado</span></summary><div class="sbody">
+<h4>O que está em movimento</h4>
+<ul class="lst">
+  <li><strong>Intercambialidade.</strong> A Nota Técnica 60/2026 da Anvisa reafirmou que a intercambialidade entre biológico e biossimilar é possível, condicionada às indicações aprovadas e a mecanismos adequados de farmacovigilância e rastreabilidade. É o documento que organiza a conversa de switch no país.</li>
+  <li><strong>Biossimilares em expansão.</strong> O mercado brasileiro recebeu neste segundo semestre novas entradas em imunologia, doença óssea e oftalmologia. A consequência prática para a área médica é que a discussão de troca deixa de ser pontual e vira rotina de serviço.</li>
+  <li><strong>Onde a área médica está contratando.</strong> No levantamento desta semana, as aberturas se concentraram em onco-hematologia, imunologia, doenças raras e respiratório. Oncologia de tumor sólido e hematologia são os dois eixos com maior volume.</li>
+  <li><strong>Um padrão a observar.</strong> Várias companhias estão publicando posições com nível I ou sem nível no título que, no corpo do anúncio, exigem atuação prévia na função. Ler a linha de experiência antes de qualquer coisa economiza candidatura e evita negativa que entra na conta.</li>
+</ul>
+</div></details>
+
+<footer><span class="l">Consultoria VM.K · Carreira &amp; Liderança</span><span class="r">Luciana Bonome</span></footer>
+</div>
+<script>
+(function(){var K="luciana-plano-23nov";
+var s=JSON.parse(localStorage.getItem(K)||"{}");
+document.querySelectorAll(".ck input").forEach(function(c,i){
+  if(s[i])c.checked=true;
+  c.addEventListener("change",function(){s[i]=c.checked;localStorage.setItem(K,JSON.stringify(s));});
+});})();
+</script>
+</body></html>
