@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plano de ação · 10 a 31 de dezembro · Luciana Bonome</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--navy:#0B1733;--navy3:#2A3E6C;
+--terra:#B8624A;--gold:#C9A353;
+--marfim:#FBF8F2;--areia:#F5EEE0;
+--ink:#1C1C1C;--mut:#8A8578;--lin:#E8E1D6;
+--disp:"Cormorant Garamond",Georgia,serif;
+--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+--hand:"Caveat",cursive;}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:300 15px/1.75 var(--sans);background:var(--marfim)}
+.wrap{max-width:780px;margin:0 auto;padding:0 28px 110px}
+
+.topbar{display:flex;justify-content:space-between;align-items:baseline;padding:44px 0 0;
+font:400 10px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--mut)}
+.topbar .r{color:var(--terra)}
+
+.eyebrow{display:flex;align-items:center;gap:14px;margin:72px 0 18px;
+font:400 10px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--terra)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--terra);flex:none}
+
+h1{font:400 46px/1.12 var(--disp);color:var(--navy);margin:0 0 14px;letter-spacing:-.5px}
+h1 em{font-style:italic;color:var(--terra)}
+.lead{font:400 17px/1.6 var(--disp);color:var(--navy3);margin:0;font-style:italic}
+.meta{font:400 10px/1.5 var(--sans);letter-spacing:.2em;color:var(--mut);margin-top:16px;text-transform:uppercase}
+.hand{font:500 20px/1.2 var(--hand);color:var(--terra);display:inline-block;transform:rotate(-2deg);margin:26px 0 0}
+
+details.sec{border-top:1px solid var(--lin);margin:0}
+details.sec:first-of-type{margin-top:64px}
+details.sec>summary{cursor:pointer;padding:26px 0 22px;list-style:none;
+font:500 23px/1.25 var(--disp);color:var(--navy);display:flex;align-items:baseline;gap:13px}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::before{content:"◆";color:var(--terra);font-size:7px;transition:transform .2s;flex:none;position:relative;top:-5px}
+details.sec[open]>summary::before{transform:rotate(45deg)}
+details.sec>summary:hover{color:var(--terra)}
+.sbody{padding:0 0 42px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:30px 26px;margin:6px 0 46px}
+.card{}
+.cnum{font:400 42px/1 var(--disp);color:var(--navy)}
+.card.win .cnum{color:var(--terra)}
+.clab{font:400 9.5px/1.6 var(--sans);letter-spacing:.17em;text-transform:uppercase;color:var(--mut);margin-top:9px}
+.clab span{display:block;text-transform:none;letter-spacing:.02em;opacity:.8}
+
+.note{border-left:1px solid var(--terra);padding:2px 0 2px 18px;margin:24px 0;font-size:14.5px;color:#3a3a38}
+.note.win{border-left-color:var(--gold)}
+.note.alerta{border-left-color:var(--terra)}
+
+table{width:100%;border-collapse:collapse;margin:22px 0;font-size:13.5px}
+th{text-align:left;padding:0 14px 10px 0;border-bottom:1px solid var(--navy);color:var(--navy);
+font:500 9.5px/1.4 var(--sans);letter-spacing:.17em;text-transform:uppercase}
+td{padding:13px 14px 13px 0;border-bottom:1px solid var(--lin);vertical-align:top}
+tr.win td{color:var(--navy)}
+.mini{font-size:11.5px;color:var(--mut)}
+a{color:var(--terra);text-decoration:none;border-bottom:1px solid rgba(184,98,74,.28)}
+a:hover{border-bottom-color:var(--terra)}
+
+details.day{border-bottom:1px solid var(--lin)}
+details.day.rest{opacity:.5}
+details.day>summary{cursor:pointer;padding:17px 0;display:flex;align-items:baseline;gap:16px;list-style:none}
+details.day>summary::-webkit-details-marker{display:none}
+details.day>summary:hover .ddata{color:var(--terra)}
+.dnum{color:var(--gold);font:400 11px/1 var(--sans);letter-spacing:.1em;flex:none;width:16px}
+.ddata{font:500 16px/1.2 var(--disp);color:var(--navy);letter-spacing:.2px}
+.dsub{color:var(--mut);font-size:12.5px;font-weight:300}
+.dbody{padding:2px 0 26px 32px}
+
+.blk{margin:22px 0}
+.blk.win{}
+h4{font:400 9.5px/1.4 var(--sans);letter-spacing:.19em;text-transform:uppercase;color:var(--terra);margin:0 0 11px}
+.blk p{margin:0 0 9px;font-size:13.8px}
+ul.lst{margin:0;padding-left:0;list-style:none}
+ul.lst li{font-size:13.8px;margin-bottom:9px;padding-left:18px;position:relative}
+ul.lst li::before{content:"◆";position:absolute;left:0;top:0;color:var(--terra);font-size:6px;line-height:2.9}
+
+.ck{display:flex;gap:11px;align-items:flex-start;padding:7px 0;font-size:13.8px;cursor:pointer}
+.ck input{margin-top:4px;width:13px;height:13px;flex:none;accent-color:var(--terra)}
+.ck input:checked+span{opacity:.38;text-decoration:line-through}
+
+.valida{padding:0 0 14px;margin:0 0 4px;
+font:400 9.5px/1.5 var(--sans);letter-spacing:.17em;text-transform:uppercase;color:var(--gold)}
+.mtext{border-left:1px solid var(--lin);padding:4px 0 4px 20px;font-size:14.5px;color:#3a3a38}
+.mtext p{margin:0 0 11px}
+.mtext p:last-child{margin-bottom:0}
+
+footer{margin-top:76px;padding-top:22px;border-top:1px solid var(--lin);display:flex;justify-content:space-between;
+font:400 9.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+footer .r{color:var(--terra)}
+@media(max-width:620px){.wrap{padding:0 20px 80px}h1{font-size:33px}.dbody{padding-left:0}}
+</style></head><body><div class="wrap">
+
+<div class="topbar"><span class="l">Karen Montagner</span><span class="r">Plano · Dezembro</span></div>
+
+<div class="eyebrow">Programa de Evolução Contínua</div>
+<h1>Plano de ação · <em>10 a 31 de dezembro</em></h1>
+<div class="lead">Luciana Bonome, PhD</div>
+<div class="meta">Consultoria VM.K &nbsp;·&nbsp; ciclo de 10/12 a 31/12 de 2026</div>
+
+<details class="sec" open><summary><span class="stit">1 · Onde você chegou</span></summary><div class="sbody">
+<div class="cards">
+  <div class="card win"><div class="cnum">15</div><div class="clab">entrevistas realizadas<br>no ano</div></div>
+  <div class="card win"><div class="cnum">12</div><div class="clab">candidaturas ativas</div></div>
+  <div class="card win"><div class="cnum">3</div><div class="clab">calls de networking<br>realizadas</div></div>
+  <div class="card"><div class="cnum">2.183</div><div class="clab">seguidores no LinkedIn<br><span>+99 desde outubro</span></div></div>
+  <div class="card win"><div class="cnum">6%</div><div class="clab">do alcance do conteúdo<br><span>é MSL — era 3%</span></div></div>
+  <div class="card"><div class="cnum">307</div><div class="clab">envios da newsletter<br><span>por edição</span></div></div>
+</div>
+
+<div class="note win"><strong>O conteúdo subiu de régua, e dá para medir.</strong> A fatia de MSL alcançada pelas publicações dobrou — de 3% para 6%. E o público de nível iniciante caiu de 34% para 26%. Você está falando cada vez mais com quem decide, e cada vez menos com quem está começando.</div>
+
+<h4>O que novembro entregou</h4>
+<ul class="lst">
+  <li><strong>Celltrion</strong> — processo encerrado sem aprovação, depois de entrevista com a gerente médica e apresentação de caso. Foi o processo mais avançado do ano. Pedido de feedback enviado à Alda.</li>
+  <li><strong>AbbVie — Oncology Pipeline MSL</strong>. Candidatura enviada, com indicação da Valéria Vianna. Mensagem à Natalia Guisso, gestora da posição.</li>
+  <li><strong>GSK</strong> — duas posições de Hepatologia abertas, candidatura enviada. Contato com o Rodrigo Zilli, Diretor Médico de Hepatologia e Virologia.</li>
+  <li><strong>Adium</strong> — call realizada com o Kleison Merlo, MSL com doutorado que fez a mesma travessia.</li>
+  <li><strong>Seis currículos novos</strong> construídos no mês: Adium, Dr. Reddy's, AstraZeneca, AbbVie Pipeline, GSK Hepatologia e o geral de MSL.</li>
+</ul>
+
+<h4>Agenda em aberto</h4>
+<table>
+<tr><th>O quê</th><th>Com quem</th><th>Situação</th></tr>
+<tr class="win"><td>Call de networking</td><td>Sérgio Amaro Filho — MSL Head, GSK</td><td>Aceita, sem data. Prioridade do mês.</td></tr>
+<tr><td>Feedback do processo</td><td>Alda Silva — Celltrion</td><td>Pedido enviado, aguardando.</td></tr>
+<tr><td>Primeira abordagem</td><td>Rodrigo Zilli — Diretor Médico Hepatologia e Virologia, GSK</td><td>Mensagem pronta para envio.</td></tr>
+<tr><td>Follow-up</td><td>Natalia Guisso — Medical Manager Pipeline, AbbVie</td><td>Enviado. Aguardando.</td></tr>
+</table>
+
+<h4>Meta de dezembro</h4>
+<ul class="lst">
+  <li><strong>Dez conversas novas abertas</strong> — dezembro é o mês do ano em que mensagem de reconexão passa sem atrito.</li>
+  <li><strong>Três calls realizadas</strong>, com Sérgio Amaro em primeiro lugar.</li>
+  <li><strong>Busca de vagas todos os dias úteis</strong>, com os filtros de 24 horas. Requisição de fim de ano fecha rápido.</li>
+  <li><strong>Dois comentários estratégicos por dia</strong> — é o que mais move composição de audiência com menos esforço.</li>
+  <li><strong>Seis publicações e uma newsletter</strong>, todas ancoradas em fato do mês.</li>
+  <li><strong>Reabrir três processos frios</strong> de empresas onde já houve entrevista.</li>
+</ul>
+</div></details><details class="sec" open><summary><span class="stit">2 · Plano de ação — dezembro</span></summary><div class="sbody"><div class="note">Conteúdo, networking e busca de vagas. Fins de semana e recesso estão marcados e são para cumprir. Cada item tem caixa de marcação e o progresso fica salvo neste navegador.</div><details class="day"><summary><span class="dnum">1</span><span class="ddata">Quinta, 10/12</span><span class="dsub">ASH · GSK · abertura do ciclo</span></summary><div class="dbody"><div class="blk"><h4>Rotina do dia</h4><label class="ck"><input type="checkbox"><span><strong>Busca de vagas</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">MSL, últimas 24h ↗</a> e <a href="https://www.linkedin.com/jobs/search/?keywords=%22Medical%20Affairs%22&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">Medical Affairs, últimas 24h ↗</a>. Os seis filtros completos estão na seção 3.</span></label><label class="ck"><input type="checkbox"><span><strong>Comentário estratégico</strong> — duas publicações de gestores médicos, MSLs ou das companhias do radar. Comentário com densidade técnica, não concordância. Comentar bem aparece mais do que publicar morno.</span></label></div><div class="blk"><h4>Sugestão de conteúdo — 9h às 11h</h4><div class="valida">Sugestão de conteúdo. Muito importante que você, a especialista, valide antes de publicar.</div><div class="mtext"><p><strong>O que o ASH 2026 trouxe.</strong> O congresso da American Society of Hematology acontece no início de dezembro e é a maior fonte de novidade em onco-hematologia do ano. Escolha um tema que cruze com o seu repertório — doença residual mensurável, estratificação por imunofenotipagem, ou terapia celular — e escreva a leitura técnica, não o resumo.</p><p>Onde pesquisar: <a href="https://www.hematology.org/meetings/annual-meeting" target="_blank">ASH Annual Meeting ↗</a> · <a href="https://ashpublications.org/blood" target="_blank">Blood (ASH) ↗</a> · <a href="https://www.abhh.org.br/" target="_blank">ABHH ↗</a></p></div></div><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Rodrigo Zilli Haanwinckel — Diretor Médico de Hepatologia e Virologia, GSK.</strong> Enviar a mensagem com as duas candidaturas de hepatologia e o mestrado em hepatite C.</span></label></div></div></details><details class="day"><summary><span class="dnum">2</span><span class="ddata">Sexta, 11/12</span><span class="dsub">GSK · reconexão</span></summary><div class="dbody"><div class="blk"><h4>Rotina do dia</h4><label class="ck"><input type="checkbox"><span><strong>Busca de vagas</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">MSL, últimas 24h ↗</a> e <a href="https://www.linkedin.com/jobs/search/?keywords=%22Medical%20Affairs%22&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">Medical Affairs, últimas 24h ↗</a>. Os seis filtros completos estão na seção 3.</span></label><label class="ck"><input type="checkbox"><span><strong>Comentário estratégico</strong> — duas publicações de gestores médicos, MSLs ou das companhias do radar. Comentário com densidade técnica, não concordância. Comentar bem aparece mais do que publicar morno.</span></label></div><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Sérgio Amaro Filho — MSL Head, GSK.</strong> Ele aceitou conversar e a call não tem data. Devolver com três janelas concretas para a semana de 14/12. Com as duas vagas de hepatologia abertas na casa dele, a conversa ganhou urgência.</span></label></div><div class="blk"><h4>Networking — reconexão</h4><label class="ck"><input type="checkbox"><span><strong>Valéria Vianna — AbbVie.</strong> Ela indicou a Luciana para a vaga de Pipeline. Agradecer, contar que a candidatura foi enviada e que a Natalia foi contatada. Quem indica quer saber no que deu.</span></label></div></div></details><details class="day rest"><summary><span class="dnum">3</span><span class="ddata">Sábado 12 e domingo 13</span><span class="dsub">sem atividade</span></summary><div class="dbody"><div class="blk"><h4>Fim de semana</h4><div class="mtext"><p>Zero LinkedIn, zero candidatura, zero busca. Em dezembro, descanso de fim de semana é regra.</p></div></div></div></details><details class="day"><summary><span class="dnum">4</span><span class="ddata">Segunda, 14/12</span><span class="dsub">Anvisa · AstraZeneca</span></summary><div class="dbody"><div class="blk"><h4>Rotina do dia</h4><label class="ck"><input type="checkbox"><span><strong>Busca de vagas</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">MSL, últimas 24h ↗</a> e <a href="https://www.linkedin.com/jobs/search/?keywords=%22Medical%20Affairs%22&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">Medical Affairs, últimas 24h ↗</a>. Os seis filtros completos estão na seção 3.</span></label><label class="ck"><input type="checkbox"><span><strong>Comentário estratégico</strong> — duas publicações de gestores médicos, MSLs ou das companhias do radar. Comentário com densidade técnica, não concordância. Comentar bem aparece mais do que publicar morno.</span></label></div><div class="blk"><h4>Sugestão de conteúdo — 9h às 11h</h4><div class="valida">Sugestão de conteúdo. Muito importante que você, a especialista, valide antes de publicar.</div><div class="mtext"><p><strong>O que a Anvisa decidiu neste ano.</strong> Dezembro é mês de balanço regulatório. Levantar as decisões de 2026 que mudaram a rotina de quem trabalha com evidência — intercambialidade, registros de biossimilares, novas RDC — e escrever sobre a que teve mais efeito prático.</p><p>Onde pesquisar: <a href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa" target="_blank">Notícias Anvisa ↗</a> · <a href="https://www.gov.br/conitec/pt-br" target="_blank">Conitec ↗</a> · <a href="https://www.in.gov.br/consulta/-/buscar/dou?q=anvisa" target="_blank">Diário Oficial ↗</a></p></div></div><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Monique Beltrão, PhD — MSL Manager de Onco-Hematologia, AstraZeneca.</strong> Doutora liderando time de MSL. A pergunta: se repertório diagnóstico de bancada conta como experiência de área terapêutica na régua dela.</span></label></div></div></details><details class="day"><summary><span class="dnum">5</span><span class="ddata">Terça, 15/12</span><span class="dsub">Adium · pipeline</span></summary><div class="dbody"><div class="blk"><h4>Rotina do dia</h4><label class="ck"><input type="checkbox"><span><strong>Busca de vagas</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">MSL, últimas 24h ↗</a> e <a href="https://www.linkedin.com/jobs/search/?keywords=%22Medical%20Affairs%22&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">Medical Affairs, últimas 24h ↗</a>. Os seis filtros completos estão na seção 3.</span></label><label class="ck"><input type="checkbox"><span><strong>Comentário estratégico</strong> — duas publicações de gestores médicos, MSLs ou das companhias do radar. Comentário com densidade técnica, não concordância. Comentar bem aparece mais do que publicar morno.</span></label></div><div class="blk"><h4>Sugestão de conteúdo — 9h às 11h</h4><div class="valida">Sugestão de conteúdo. Muito importante que você, a especialista, valide antes de publicar.</div><div class="mtext"><p><strong>O que entrou no pipeline brasileiro em 2026.</strong> Aprovações da Anvisa no ano, por área terapêutica. A leitura própria: onde o Brasil acompanhou o ritmo global e onde ficou atrás — e o que isso significa para quem trabalha com acesso.</p><p>Onde pesquisar: <a href="https://consultas.anvisa.gov.br/#/medicamentos/" target="_blank">Consultas Anvisa — medicamentos ↗</a> · <a href="https://www.fda.gov/drugs/development-approval-process-drugs/novel-drug-approvals-fda" target="_blank">FDA Novel Drug Approvals ↗</a> · <a href="https://www.ema.europa.eu/en/medicines" target="_blank">EMA ↗</a></p></div></div><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Daniela Mencaroni Rodrigues, MD, PhD — Medical Affairs, Adium.</strong> Já é conexão. A conversa com o Kleison abriu a porta da casa; ela é o degrau seguinte.</span></label><label class="ck"><input type="checkbox"><span><strong>Andréa Neves — MSL Rare Disease, Adium.</strong> Par direto na área da vaga.</span></label></div></div></details><details class="day"><summary><span class="dnum">6</span><span class="ddata">Quarta, 16/12</span><span class="dsub">reconexão de processos frios</span></summary><div class="dbody"><div class="blk"><h4>Rotina do dia</h4><label class="ck"><input type="checkbox"><span><strong>Busca de vagas</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">MSL, últimas 24h ↗</a> e <a href="https://www.linkedin.com/jobs/search/?keywords=%22Medical%20Affairs%22&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">Medical Affairs, últimas 24h ↗</a>. Os seis filtros completos estão na seção 3.</span></label><label class="ck"><input type="checkbox"><span><strong>Comentário estratégico</strong> — duas publicações de gestores médicos, MSLs ou das companhias do radar. Comentário com densidade técnica, não concordância. Comentar bem aparece mais do que publicar morno.</span></label></div><div class="blk"><h4>Sugestão de conteúdo — 9h às 11h</h4><div class="valida">Sugestão de conteúdo. Muito importante que você, a especialista, valide antes de publicar.</div><div class="mtext"><p><strong>Diagnóstico como gargalo de acesso.</strong> Tema do seu repertório, com dado do ano: tempo até o diagnóstico em doença rara no Brasil, ou cobertura de teste molecular no SUS. Fechar com pergunta dirigida a quem atua em acesso.</p><p>Onde pesquisar: <a href="https://www.gov.br/conitec/pt-br/assuntos/avaliacao-de-tecnologias-em-saude/relatorios-de-recomendacao" target="_blank">Relatórios Conitec ↗</a> · <a href="https://interfarma.org.br/publicacoes/" target="_blank">Interfarma ↗</a> · <a href="https://www.scielo.br/" target="_blank">SciELO ↗</a></p></div></div><div class="blk"><h4>Networking — reconexão de fim de ano</h4><label class="ck"><input type="checkbox"><span>Escolher <strong>três empresas onde houve entrevista e o processo esfriou</strong> — Takeda, Merck, Biopas, Gencell, Janssen. Mensagem curta de fim de ano para a pessoa com quem ela falou: balanço, agradecimento pela conversa e interesse mantido para 2027.</span></label><label class="ck"><input type="checkbox"><span>Dezembro é o único mês em que esse tipo de mensagem não parece cobrança. Use a janela.</span></label></div></div></details><details class="day"><summary><span class="dnum">7</span><span class="ddata">Quinta, 17/12</span><span class="dsub">UCB · AstraZeneca</span></summary><div class="dbody"><div class="blk"><h4>Rotina do dia</h4><label class="ck"><input type="checkbox"><span><strong>Busca de vagas</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">MSL, últimas 24h ↗</a> e <a href="https://www.linkedin.com/jobs/search/?keywords=%22Medical%20Affairs%22&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">Medical Affairs, últimas 24h ↗</a>. Os seis filtros completos estão na seção 3.</span></label><label class="ck"><input type="checkbox"><span><strong>Comentário estratégico</strong> — duas publicações de gestores médicos, MSLs ou das companhias do radar. Comentário com densidade técnica, não concordância. Comentar bem aparece mais do que publicar morno.</span></label></div><div class="blk"><h4>Networking — conversa nova</h4><label class="ck"><input type="checkbox"><span><strong>Mauro Amaral — Medical Strategy and Field Lead, UCB.</strong> Neurologia e doenças raras. É a abordagem mais atrasada do funil e a de maior afinidade técnica com o perfil dela.</span></label><label class="ck"><input type="checkbox"><span><strong>Maristela Sampaio — Associate Director Medical Affairs, Rare Disease, AstraZeneca.</strong></span></label></div><div class="blk"><h4>Sem publicação própria</h4><div class="mtext"><p>O dia é de comentário, não de post. Os dois comentários da rotina valem mais hoje, em semana cheia de retrospectiva.</p></div></div></div></details><details class="day"><summary><span class="dnum">8</span><span class="ddata">Sexta, 18/12</span><span class="dsub">newsletter · busca ampliada</span></summary><div class="dbody"><div class="blk"><h4>Rotina do dia</h4><label class="ck"><input type="checkbox"><span><strong>Busca de vagas</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">MSL, últimas 24h ↗</a> e <a href="https://www.linkedin.com/jobs/search/?keywords=%22Medical%20Affairs%22&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">Medical Affairs, últimas 24h ↗</a>. Os seis filtros completos estão na seção 3.</span></label><label class="ck"><input type="checkbox"><span><strong>Comentário estratégico</strong> — duas publicações de gestores médicos, MSLs ou das companhias do radar. Comentário com densidade técnica, não concordância. Comentar bem aparece mais do que publicar morno.</span></label></div><div class="blk"><h4>Busca de vagas — rodada ampliada, 45 minutos</h4><label class="ck"><input type="checkbox"><span><strong>Medical Science Liaison</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span><strong>Medical Affairs</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=%22Medical%20Affairs%22&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span><strong>Hepatologia e infectologia</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=MSL%20OR%20%22medical%20affairs%22%20hepatologia%20OR%20infectologia&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span><strong>Onco-hematologia</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=MSL%20hematologia%20OR%20oncologia&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span><strong>Doenças raras</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=MSL%20OR%20%22medical%20affairs%22%20%22doen%C3%A7as%20raras%22&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label><label class="ck"><input type="checkbox"><span><strong>Diagnóstico e pesquisa clínica</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=%22scientific%20advisor%22%20OR%20%22pesquisa%20cl%C3%ADnica%22%20OR%20%22informa%C3%A7%C3%A3o%20m%C3%A9dica%22&geoId=106057199&f_TPR=r604800&sortBy=DD" target="_blank">abrir busca ↗</a></span></label></div><div class="blk"><h4>Sugestão de conteúdo — newsletter</h4><div class="valida">Sugestão de conteúdo. Muito importante que você, a especialista, valide antes de publicar.</div><div class="mtext"><p><strong>Edição de fechamento do ano.</strong> Não retrospectiva pessoal. Uma tese: o que mudou em 2026 na forma como a evidência vira decisão no Brasil — regulatório, incorporação, uso de dado de mundo real — e o que isso exige de quem trabalha em área médica em 2027.</p><p>Onde pesquisar: <a href="https://www.nature.com/nrd/" target="_blank">Nature Reviews Drug Discovery ↗</a> · <a href="https://endpts.com/" target="_blank">Endpoints News ↗</a> · <a href="https://www.gov.br/conitec/pt-br" target="_blank">Conitec ↗</a></p></div></div></div></details><details class="day rest"><summary><span class="dnum">9</span><span class="ddata">Sábado 19 e domingo 20</span><span class="dsub">sem atividade</span></summary><div class="dbody"><div class="blk"><h4>Fim de semana</h4><div class="mtext"><p>Sem produção.</p></div></div></div></details><details class="day"><summary><span class="dnum">10</span><span class="ddata">Segunda, 21/12</span><span class="dsub">último post do ano</span></summary><div class="dbody"><div class="blk"><h4>Rotina do dia</h4><label class="ck"><input type="checkbox"><span><strong>Busca de vagas</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">MSL, últimas 24h ↗</a> e <a href="https://www.linkedin.com/jobs/search/?keywords=%22Medical%20Affairs%22&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">Medical Affairs, últimas 24h ↗</a>. Os seis filtros completos estão na seção 3.</span></label><label class="ck"><input type="checkbox"><span><strong>Comentário estratégico</strong> — duas publicações de gestores médicos, MSLs ou das companhias do radar. Comentário com densidade técnica, não concordância. Comentar bem aparece mais do que publicar morno.</span></label></div><div class="blk"><h4>Sugestão de conteúdo — 9h às 11h</h4><div class="valida">Sugestão de conteúdo. Muito importante que você, a especialista, valide antes de publicar.</div><div class="mtext"><p><strong>O post de fechamento do ano — e este é sobre você.</strong> É a única publicação do ciclo em primeira pessoa, e tem data certa: a semana em que todo mundo faz balanço e a audiência espera esse tom.</p><p><strong>A tese:</strong> 2026 foi um ano de descoberta, de construção de repertório e de rede, com um foco só — conquistar uma posição em Medical Affairs. E o que o ano ensinou foi o tamanho do preparo que esse movimento exige.</p><p><strong>O que desenvolver:</strong> o que você aprendeu sobre o que a área médica realmente cobra de quem chega; como mudou a sua forma de ler evidência e de conversar com especialista; e o que significa chegar ao fim do ano preparada — não esperando, preparada.</p><p><strong>O fechamento:</strong> afirmação de intenção para 2027, não pedido. Você segue motivada e segue mirando esse lugar.</p><p><strong>O que evitar:</strong> queixa, lamento, agradecimento genérico a uma lista de pessoas, e qualquer menção a processo seletivo específico ou a negativa. O tom é de quem se preparou o ano inteiro, não de quem está esperando uma chance.</p></div></div><div class="blk"><h4>Networking — fechamento</h4><label class="ck"><input type="checkbox"><span>Mensagem de fim de ano para <strong>quem avançou com ela em 2026</strong>: Kleison Merlo, Rafael Mantovani, Valéria Vianna, Sérgio Amaro, Daniela Ierardi. Curta, sem pedido, retomando um ponto da conversa que tiveram.</span></label></div></div></details><details class="day"><summary><span class="dnum">11</span><span class="ddata">Terça, 22/12</span><span class="dsub">organização e balanço</span></summary><div class="dbody"><div class="blk"><h4>Rotina do dia</h4><label class="ck"><input type="checkbox"><span><strong>Busca de vagas</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">MSL, últimas 24h ↗</a> e <a href="https://www.linkedin.com/jobs/search/?keywords=%22Medical%20Affairs%22&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">Medical Affairs, últimas 24h ↗</a>. Os seis filtros completos estão na seção 3.</span></label><label class="ck"><input type="checkbox"><span><strong>Comentário estratégico</strong> — duas publicações de gestores médicos, MSLs ou das companhias do radar. Comentário com densidade técnica, não concordância. Comentar bem aparece mais do que publicar morno.</span></label></div><div class="blk"><h4>Fechamento operacional</h4><label class="ck"><input type="checkbox"><span>Atualizar a planilha com tudo do mês: candidaturas, etapas, conversas realizadas e desfechos.</span></label><label class="ck"><input type="checkbox"><span>Baixar o relatório de analytics do LinkedIn e comparar com o recorte de 24/11 a 07/12.</span></label><label class="ck"><input type="checkbox"><span>Listar os processos que entram em 2027 vivos e os que precisam ser reabertos em janeiro.</span></label></div><div class="blk"><h4>Networking — última rodada</h4><label class="ck"><input type="checkbox"><span>Responder quem respondeu. Nenhuma conversa de dezembro deve entrar em janeiro sem retorno dela.</span></label></div></div></details><details class="day rest"><summary><span class="dnum">12</span><span class="ddata">23, 24 e 25 de dezembro</span><span class="dsub">recesso — sem atividade</span></summary><div class="dbody"><div class="blk"><h4>Família</h4><div class="mtext"><p>Nada de LinkedIn, busca, candidatura, leitura técnica ou preparação. Três dias inteiros fora.</p></div></div></div></details><details class="day rest"><summary><span class="dnum">13</span><span class="ddata">Sábado 26 e domingo 27</span><span class="dsub">sem atividade</span></summary><div class="dbody"><div class="blk"><h4>Fim de semana</h4><div class="mtext"><p>Sem produção.</p></div></div></div></details><details class="day"><summary><span class="dnum">14</span><span class="ddata">Segunda, 28/12</span><span class="dsub">um dia leve</span></summary><div class="dbody"><div class="blk"><h4>Rotina do dia — versão curta</h4><label class="ck"><input type="checkbox"><span><strong>Busca de vagas</strong> — <a href="https://www.linkedin.com/jobs/search/?keywords=Medical%20Science%20Liaison&geoId=106057199&f_TPR=r86400&sortBy=DD" target="_blank">MSL, últimas 24h ↗</a>. Empresas que não fecharam requisição em dezembro republicam na primeira semana de janeiro; vale saber o que ficou em aberto.</span></label><label class="ck"><input type="checkbox"><span><strong>Um comentário estratégico</strong>, se houver publicação que valha.</span></label></div><div class="blk"><h4>Sugestão de conteúdo — opcional</h4><div class="valida">Sugestão de conteúdo. Muito importante que você, a especialista, valide antes de publicar.</div><div class="mtext"><p>Se houver vontade: repost comentado de um conteúdo técnico guardado no ano. Se não houver, não force — a audiência entre o Natal e o Ano-Novo é mínima.</p></div></div></div></details><details class="day rest"><summary><span class="dnum">15</span><span class="ddata">29, 30 e 31 de dezembro</span><span class="dsub">recesso — sem atividade</span></summary><div class="dbody"><div class="blk"><h4>Virada</h4><div class="mtext"><p>Fora. O ano foi longo: quinze entrevistas, um processo que chegou à apresentação de caso e uma rede construída do zero. Janeiro começa com isso de pé.</p></div></div></div></details></div></details><details class="sec" open><summary><span class="stit">3 · Posições abertas</span></summary><div class="sbody">
+<div class="note">Requisito lido no corpo do anúncio, não inferido pelo título. Dezembro concentra requisição que precisa fechar antes do recesso — vale rodar as buscas toda semana.</div>
+<table>
+<tr><th>Posição</th><th>Base</th><th>Leitura do requisito</th></tr>
+<tr class="win"><td><strong>GSK</strong> — Gerente Médico Científico (MSL), Hepatologia<br><span class="mini"><a href="https://www.linkedin.com/jobs/view/4495436328/" target="_blank">ver vaga ↗</a></span></td><td>SP, Brasília, Recife ou Salvador · remoto</td><td><strong>Candidatura enviada.</strong> Pede MSL <em>e/ou</em> Medical Affairs — mais aberta que a sênior. Doutorado preferencial. Hepatologia e infectologia como diferencial, que é o mestrado dela.</td></tr>
+<tr class="win"><td><strong>AbbVie</strong> — Oncology Pipeline MSL<br><span class="mini"><a href="https://www.linkedin.com/jobs/view/4493692687/" target="_blank">ver vaga ↗</a></span></td><td>São Paulo</td><td><strong>Candidatura enviada, com indicação.</strong> Aceita "MSL <em>ou</em> pesquisa clínica (coordenador)" — o cargo literal dela na ABN. Melhor aderência do ano.</td></tr>
+<tr class="win"><td><strong>Snibe</strong> — Scientific Advisor<br><span class="mini"><a href="https://www.linkedin.com/jobs/view/4493955844/" target="_blank">ver vaga ↗</a></span></td><td>São Paulo, híbrido</td><td><strong>Enviar.</strong> Diagnóstico in vitro. Pede mestrado ou superior em Biologia Molecular ou Imunologia, sem exigência de indústria. Princípios de ensaio e controle de qualidade são o requisito, não a transferência.</td></tr>
+<tr class="win"><td><strong>Boehringer Ingelheim</strong> — Medical Science Liaison<br><span class="mini"><a href="https://www.linkedin.com/jobs/view/4493014293/" target="_blank">ver vaga ↗</a></span></td><td>São Paulo, híbrido</td><td><strong>Confirmar com a Lívia Gamba</strong> se é requisição nova. Aceita "experiência como pesquisadora e/ou como MSL".</td></tr>
+<tr><td><strong>Adium Brasil</strong> — MSL Doenças Raras<br><span class="mini"><a href="https://www.linkedin.com/jobs/view/4492615435/" target="_blank">ver vaga ↗</a></span></td><td>São Paulo, presencial</td><td>Candidatura enviada. Pede atuação prévia como MSL, mas a rede dentro da casa está construída — Kleison, Daniela, Andréa.</td></tr>
+<tr><td><strong>GSK</strong> — Pipeline MSL Sênior, Hepatologia<br><span class="mini"><a href="https://www.linkedin.com/jobs/view/4493059223/" target="_blank">ver vaga ↗</a></span></td><td>São Paulo, remoto</td><td>Candidatura enviada. Sênior, e pede MSL <em>e</em> pesquisa de campo. Entra pela conversa com o Sérgio Amaro, não pelo portal.</td></tr>
+</table>
+</div></details><details class="sec" open><summary><span class="stit">4 · Processos em andamento</span></summary><div class="sbody">
+<table>
+<tr><th>Companhia</th><th>Onde está</th><th>Dezembro</th></tr>
+<tr class="win"><td><strong>AbbVie</strong> — Oncology Pipeline</td><td>Candidatura enviada com indicação da Valéria Vianna. Follow-up enviado à Natalia Guisso, gestora.</td><td>Aguardar. Se não houver retorno até 18/12, retomar em janeiro.</td></tr>
+<tr class="win"><td><strong>GSK</strong> — Hepatologia</td><td>Duas candidaturas enviadas. Rodrigo Zilli e Sérgio Amaro mapeados.</td><td>Mensagem ao Rodrigo em 10/12. Call com o Sérgio é a prioridade do mês.</td></tr>
+<tr><td><strong>Adium</strong></td><td>Candidatura enviada. Call com Kleison Merlo realizada em 01/12.</td><td>Daniela Mencaroni e Andréa Neves em 15/12.</td></tr>
+<tr><td><strong>Celltrion</strong></td><td>Encerrado sem aprovação após apresentação de caso.</td><td>Feedback pedido à Alda. Relação a manter — ela viu o trabalho dela de perto.</td></tr>
+<tr><td><strong>Dr. Reddy's · Pint Pharma · Servier · PTC · Thermo Fisher</strong></td><td>Candidaturas enviadas, sem retorno.</td><td>Rede rasa nas cinco. Mapear uma pessoa por companhia antes de janeiro.</td></tr>
+<tr><td><strong>AbbVie</strong> — Neurociência</td><td>Entrevista com a gestora em 25/09. Faixa alinhada com a Marina. Sem desfecho.</td><td>Processo parado há mais de dois meses. Tratar como frio.</td></tr>
+<tr><td><strong>UCB · BeOne · J&amp;J · Boehringer</strong></td><td>Candidaturas enviadas.</td><td>Mauro Amaral (UCB) em 17/12. Débora Pupo (BeOne) segue pendente.</td></tr>
+</table>
+</div></details><details class="sec"><summary><span class="stit">5 · Leitura de mercado</span></summary><div class="sbody">
+<h4>O que acontece em dezembro, e que vira conteúdo</h4>
+<ul class="lst">
+  <li><strong>ASH — American Society of Hematology.</strong> Principal congresso de onco-hematologia do mundo, no início do mês. É a maior fonte de novidade técnica do período e cruza direto com citometria, doença residual e terapia celular.</li>
+  <li><strong>Balanço regulatório.</strong> Dezembro fecha o ciclo da Anvisa e da Conitec. Registros do ano, incorporações aprovadas e negadas, e consultas públicas abertas — material farto para leitura própria.</li>
+  <li><strong>Retrospectivas de pipeline.</strong> FDA e EMA publicam os balanços de aprovações do ano. Comparar com o que entrou no Brasil é um ângulo que quase ninguém faz.</li>
+  <li><strong>Janela de reconexão.</strong> Dezembro é o único mês em que mensagem de fim de ano para contato frio não parece cobrança. Vale para todas as empresas onde houve entrevista e o processo esfriou.</li>
+</ul>
+
+<h4>Onde pesquisar — fontes para embasar os posts</h4>
+<table>
+<tr><th>Fonte</th><th>Para quê</th></tr>
+<tr><td><a href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa" target="_blank">Notícias Anvisa ↗</a></td><td>Registros, notas técnicas, consultas públicas. Base de qualquer post regulatório.</td></tr>
+<tr><td><a href="https://www.gov.br/conitec/pt-br" target="_blank">Conitec ↗</a></td><td>Relatórios de recomendação e incorporação no SUS. O elo entre evidência e acesso.</td></tr>
+<tr><td><a href="https://www.hematology.org/meetings/annual-meeting" target="_blank">ASH Annual Meeting ↗</a> · <a href="https://ashpublications.org/blood" target="_blank">Blood ↗</a></td><td>Onco-hematologia. O congresso e o periódico da sociedade.</td></tr>
+<tr><td><a href="https://www.fda.gov/drugs/development-approval-process-drugs/novel-drug-approvals-fda" target="_blank">FDA Novel Drug Approvals ↗</a> · <a href="https://www.ema.europa.eu/en/medicines" target="_blank">EMA ↗</a></td><td>Aprovações do ano. Comparação com o Brasil.</td></tr>
+<tr><td><a href="https://www.nature.com/nrd/" target="_blank">Nature Reviews Drug Discovery ↗</a> · <a href="https://endpts.com/" target="_blank">Endpoints News ↗</a></td><td>Movimentação de pipeline e de indústria.</td></tr>
+<tr><td><a href="https://www.nejm.org/" target="_blank">NEJM ↗</a> · <a href="https://www.thelancet.com/" target="_blank">The Lancet ↗</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank">PubMed ↗</a></td><td>Literatura primária para leitura crítica.</td></tr>
+<tr><td><a href="https://www.abhh.org.br/" target="_blank">ABHH ↗</a> · <a href="https://www.sboc.org.br/" target="_blank">SBOC ↗</a> · <a href="https://www.abneuro.org.br/" target="_blank">ABN ↗</a></td><td>Sociedades médicas brasileiras. Diretrizes e posicionamentos.</td></tr>
+<tr><td><a href="https://interfarma.org.br/publicacoes/" target="_blank">Interfarma ↗</a> · <a href="https://www.scielo.br/" target="_blank">SciELO ↗</a></td><td>Dados de mercado brasileiro e literatura nacional.</td></tr>
+</table>
+
+<h4>Regra de publicação</h4>
+<ul class="lst">
+  <li>Entre 9h e 11h, de segunda a quinta. Sábado, domingo e recesso: zero.</li>
+  <li>Parte sempre de fato verificável e recente. Fecha com pergunta dirigida a quem tem repertório.</li>
+  <li>Com candidaturas vivas em seis companhias: não nomear produto, molécula ou marca, e nada sobre a própria busca.</li>
+  <li>A métrica é composição de audiência, não alcance. Hoje: 11% da audiência é MSL, 6% do alcance do conteúdo chega nela. Fechar essa distância é o trabalho.</li>
+</ul>
+</div></details>
+
+<footer><span class="l">Consultoria VM.K · Carreira &amp; Liderança</span><span class="r">Luciana Bonome</span></footer>
+</div>
+<script>
+(function(){var K="luciana-plano-dez";
+var s=JSON.parse(localStorage.getItem(K)||"{}");
+document.querySelectorAll(".ck input").forEach(function(c,i){
+  if(s[i])c.checked=true;
+  c.addEventListener("change",function(){s[i]=c.checked;localStorage.setItem(K,JSON.stringify(s));});
+});})();
+</script>
+</body></html>
