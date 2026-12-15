@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Posições abertas · Luciana Bonome</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--navy:#0B1733;--navy3:#2A3E6C;
+--terra:#B8624A;--gold:#C9A353;
+--marfim:#FBF8F2;--areia:#F5EEE0;
+--ink:#1C1C1C;--mut:#8A8578;--lin:#E8E1D6;
+--disp:"Cormorant Garamond",Georgia,serif;
+--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+--hand:"Caveat",cursive;}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:300 15px/1.75 var(--sans);background:var(--marfim)}
+.wrap{max-width:780px;margin:0 auto;padding:0 28px 110px}
+
+.topbar{display:flex;justify-content:space-between;align-items:baseline;padding:44px 0 0;
+font:400 10px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--mut)}
+.topbar .r{color:var(--terra)}
+
+.eyebrow{display:flex;align-items:center;gap:14px;margin:72px 0 18px;
+font:400 10px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--terra)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--terra);flex:none}
+
+h1{font:400 46px/1.12 var(--disp);color:var(--navy);margin:0 0 14px;letter-spacing:-.5px}
+h1 em{font-style:italic;color:var(--terra)}
+.lead{font:400 17px/1.6 var(--disp);color:var(--navy3);margin:0;font-style:italic}
+.meta{font:400 10px/1.5 var(--sans);letter-spacing:.2em;color:var(--mut);margin-top:16px;text-transform:uppercase}
+.hand{font:500 20px/1.2 var(--hand);color:var(--terra);display:inline-block;transform:rotate(-2deg);margin:26px 0 0}
+
+details.sec{border-top:1px solid var(--lin);margin:0}
+details.sec:first-of-type{margin-top:64px}
+details.sec>summary{cursor:pointer;padding:26px 0 22px;list-style:none;
+font:500 23px/1.25 var(--disp);color:var(--navy);display:flex;align-items:baseline;gap:13px}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::before{content:"◆";color:var(--terra);font-size:7px;transition:transform .2s;flex:none;position:relative;top:-5px}
+details.sec[open]>summary::before{transform:rotate(45deg)}
+details.sec>summary:hover{color:var(--terra)}
+.sbody{padding:0 0 42px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:30px 26px;margin:6px 0 46px}
+.card{}
+.cnum{font:400 42px/1 var(--disp);color:var(--navy)}
+.card.win .cnum{color:var(--terra)}
+.clab{font:400 9.5px/1.6 var(--sans);letter-spacing:.17em;text-transform:uppercase;color:var(--mut);margin-top:9px}
+.clab span{display:block;text-transform:none;letter-spacing:.02em;opacity:.8}
+
+.note{border-left:1px solid var(--terra);padding:2px 0 2px 18px;margin:24px 0;font-size:14.5px;color:#3a3a38}
+.note.win{border-left-color:var(--gold)}
+.note.alerta{border-left-color:var(--terra)}
+
+table{width:100%;border-collapse:collapse;margin:22px 0;font-size:13.5px}
+th{text-align:left;padding:0 14px 10px 0;border-bottom:1px solid var(--navy);color:var(--navy);
+font:500 9.5px/1.4 var(--sans);letter-spacing:.17em;text-transform:uppercase}
+td{padding:13px 14px 13px 0;border-bottom:1px solid var(--lin);vertical-align:top}
+tr.win td{color:var(--navy)}
+.mini{font-size:11.5px;color:var(--mut)}
+a{color:var(--terra);text-decoration:none;border-bottom:1px solid rgba(184,98,74,.28)}
+a:hover{border-bottom-color:var(--terra)}
+
+details.day{border-bottom:1px solid var(--lin)}
+details.day.rest{opacity:.5}
+details.day>summary{cursor:pointer;padding:17px 0;display:flex;align-items:baseline;gap:16px;list-style:none}
+details.day>summary::-webkit-details-marker{display:none}
+details.day>summary:hover .ddata{color:var(--terra)}
+.dnum{color:var(--gold);font:400 11px/1 var(--sans);letter-spacing:.1em;flex:none;width:16px}
+.ddata{font:500 16px/1.2 var(--disp);color:var(--navy);letter-spacing:.2px}
+.dsub{color:var(--mut);font-size:12.5px;font-weight:300}
+.dbody{padding:2px 0 26px 32px}
+
+.blk{margin:22px 0}
+.blk.win{}
+h4{font:400 9.5px/1.4 var(--sans);letter-spacing:.19em;text-transform:uppercase;color:var(--terra);margin:0 0 11px}
+.blk p{margin:0 0 9px;font-size:13.8px}
+ul.lst{margin:0;padding-left:0;list-style:none}
+ul.lst li{font-size:13.8px;margin-bottom:9px;padding-left:18px;position:relative}
+ul.lst li::before{content:"◆";position:absolute;left:0;top:0;color:var(--terra);font-size:6px;line-height:2.9}
+
+.ck{display:flex;gap:11px;align-items:flex-start;padding:7px 0;font-size:13.8px;cursor:pointer}
+.ck input{margin-top:4px;width:13px;height:13px;flex:none;accent-color:var(--terra)}
+.ck input:checked+span{opacity:.38;text-decoration:line-through}
+
+.valida{padding:0 0 14px;margin:0 0 4px;
+font:400 9.5px/1.5 var(--sans);letter-spacing:.17em;text-transform:uppercase;color:var(--gold)}
+.mtext{border-left:1px solid var(--lin);padding:4px 0 4px 20px;font-size:14.5px;color:#3a3a38}
+.mtext p{margin:0 0 11px}
+.mtext p:last-child{margin-bottom:0}
+
+footer{margin-top:76px;padding-top:22px;border-top:1px solid var(--lin);display:flex;justify-content:space-between;
+font:400 9.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+footer .r{color:var(--terra)}
+@media(max-width:620px){.wrap{padding:0 20px 80px}h1{font-size:33px}.dbody{padding-left:0}}
+</style></head><body><div class="wrap">
+
+<div class="topbar"><span class="l">Karen Montagner</span><span class="r">Vagas · 15 Dez</span></div>
+
+<div class="eyebrow">Programa de Evolução Contínua</div>
+<h1>Posições abertas · <em>15 de dezembro</em></h1>
+<div class="lead">Luciana Bonome, PhD</div>
+<div class="meta">Consultoria VM.K &nbsp;·&nbsp; levantamento de 15 de dezembro de 2026</div>
+
+<details class="sec" open><summary><span class="stit">O levantamento</span></summary><div class="sbody">
+<div class="cards">
+  <div class="card win"><div class="cnum">5</div><div class="clab">posições aderentes<br>ao seu nível</div></div>
+  <div class="card"><div class="cnum">11</div><div class="clab">verificadas e<br>descartadas</div></div>
+  <div class="card win"><div class="cnum">1</div><div class="clab">com "Junior"<br>no título</div></div>
+</div>
+
+<div class="note win"><strong>A vaga da semana é a Johnson &amp; Johnson.</strong> É a primeira posição do ano inteiro de acompanhamento que não pede experiência prévia alguma — nem como MSL, nem em indústria. As qualificações são formação, inglês técnico, disponibilidade de viagem e CNH. E a área é hematologia, que é onde o seu repertório de bancada é mais forte.</div>
+
+<div class="note">Todas as posições abaixo tiveram a linha de experiência lida no corpo do anúncio. Título não define nível: nesta mesma lista há vagas sem marcação de senioridade que exigem anos de campo, e uma chamada de Junior que não exige nada.</div>
+</div></details><details class="sec" open><summary><span class="stit">Para enviar</span></summary><div class="sbody">
+<h4>1 · Johnson &amp; Johnson — Junior Hematology Medical Science Liaison</h4>
+<p>São Paulo · remoto · publicada há 1 dia · <a href="https://www.linkedin.com/jobs/view/4502201361/" target="_blank">ver vaga ↗</a></p>
+<ul class="lst">
+  <li><strong>Qualificações, na íntegra:</strong> formação científica — e o anúncio nomeia <em>Biological science</em>; inglês técnico; disponibilidade para 75% de viagem; CNH categoria B com pelo menos 3 anos de direção, preferencialmente em rodovia e com câmbio manual.</li>
+  <li><strong>Não há requisito de experiência.</strong> Nem MSL, nem indústria, nem anos na área terapêutica.</li>
+  <li>A função é relacionamento com médicos da comunidade e acadêmicos, resposta a demanda científica de investigadores, identificação de centros e apoio ao recrutamento, eventos de educação médica e captura de insight de campo.</li>
+  <li><strong>Por que é sua:</strong> hematologia é onde citometria de fluxo e imunofenotipagem deixam de ser competência adjacente e passam a ser a própria camada diagnóstica. E identificar centros e apoiar recrutamento é literalmente o que você fez na REDONE.br.</li>
+</ul>
+<div class="note alerta"><strong>Confirmar antes de enviar:</strong> o requisito de frota pede três anos de experiência de direção, preferencialmente em rodovia e com veículo de câmbio manual. É a única condição objetiva da vaga.</div>
+
+<h4>2 · Boehringer Ingelheim — Medical Science Liaison</h4>
+<p><a href="https://www.linkedin.com/jobs/view/4499159798/" target="_blank">Porto Alegre ↗</a> · <a href="https://www.linkedin.com/jobs/view/4498301868/" target="_blank">Recife ↗</a> · híbrido</p>
+<ul class="lst">
+  <li>Requisito: <strong>"Experiência como pesquisador(a) e/ou como MSL"</strong>. Pesquisa entra como caminho equivalente, não como diferencial.</li>
+  <li>Inglês intermediário. Conhecimento intermediário a avançado de metodologia científica e interpretação de estudos clínicos. 70% de viagem.</li>
+  <li>A Boehringer está montando um time inteiro — já são cinco praças abertas entre esta requisição e a de doenças pulmonares intersticiais.</li>
+</ul>
+
+<h4>3 · GSK — Gerente Médico Científico (MSL), Hepatologia</h4>
+<p>São Paulo, Brasília, Recife ou Salvador · remoto · <a href="https://www.linkedin.com/jobs/view/4495436328/" target="_blank">ver vaga ↗</a></p>
+<ul class="lst">
+  <li>Requisito: MSL <strong>e/ou</strong> Medical Affairs. Doutorado preferencial.</li>
+  <li><strong>Hepatologia e infectologia listadas como diferencial</strong> — e o seu mestrado foi em hepatite C.</li>
+  <li>Candidatura já enviada. Segue aberta.</li>
+</ul>
+
+<h4>4 · GSK — Gerente de Jornada do Paciente, Hepatologia</h4>
+<p>São Paulo · remoto · <a href="https://www.linkedin.com/jobs/view/4496400198/" target="_blank">ver vaga ↗</a></p>
+<ul class="lst">
+  <li>Aceita <strong>Ciências Biológicas</strong>. Pede experiência em Medical Affairs, acesso, insights <em>ou</em> estratégia em saúde — a lista é alternativa, não cumulativa.</li>
+  <li>O núcleo da função é <strong>mapeamento e desenho de jornada do paciente e fluxos de acesso</strong>. Hepatologia aparece como diferencial.</li>
+  <li>Não é posição médica de campo, é estratégia. Mas mapear barreiras de acesso serviço a serviço é exatamente o que você fez em 2023.</li>
+</ul>
+
+<h4>5 · Snibe — Scientific Advisor</h4>
+<p>São Paulo · híbrido · <a href="https://www.linkedin.com/jobs/view/4493955844/" target="_blank">ver vaga ↗</a></p>
+<ul class="lst">
+  <li>Diagnóstico in vitro. Pede <strong>mestrado ou superior em Biologia Molecular, Imunologia ou Medicina Laboratorial</strong>, sem exigência de indústria.</li>
+  <li>A função é comunicação científica com clínicos e laboratórios, apoio a publicações e estudos multicêntricos, e treinamento sobre princípios de ensaio e controle de qualidade.</li>
+  <li>Aqui a sua bancada não é transferência de competência: é o requisito.</li>
+</ul>
+</div></details><details class="sec" open><summary><span class="stit">Verificadas e fora de nível</span></summary><div class="sbody">
+<table>
+<tr><th>Posição</th><th>Por que não</th></tr>
+<tr><td><strong>AbbVie</strong> — MSL Onco/Hematologia, Rio de Janeiro<br><span class="mini">e o mesmo anúncio republicado pela Jobgether</span></td><td>Exige "experiência como MSL em hematologia". É a mesma requisição que já havíamos descartado, republicada.</td></tr>
+<tr><td><strong>AbbVie</strong> — MSL Imunologia (Dermatologia), Fortaleza</td><td>Pede mestrado ou doutorado e experiência em pesquisa e ensino, que você tem — mas também atuação prévia como MSL na indústria. Base no Nordeste e Belém.</td></tr>
+<tr><td><strong>Amgen</strong> — MSL Cardiometabolismo</td><td>"Experiência prévia como MSL com vivência comprovada em Cardiometabolismo é indispensável." Duas condições cumulativas.</td></tr>
+<tr><td><strong>Amgen</strong> — Gerente de Soluções de Campo, Doenças Raras</td><td>Exige experiência na indústria farmacêutica com atuação em campo.</td></tr>
+<tr><td><strong>argenx</strong> — Medical Science Liaison</td><td>Exige experiência significativa de campo em Medical Affairs na indústria. O eixo terapêutico seria ideal; o requisito não.</td></tr>
+<tr><td><strong>Viatris</strong> — Medical Affairs Director · <strong>IQVIA</strong> — Medical Director, Gastroenterology · <strong>Eli Lilly</strong> — Sr Director CRP Oncology e NTA Oncologia</td><td>Diretoria e aconselhamento nacional.</td></tr>
+<tr><td><strong>AMBOSS</strong> — Medical Education &amp; Market Development Manager</td><td>Exige formação médica.</td></tr>
+<tr><td><strong>BD</strong> — Especialista Marketing Clínico · <strong>Bracco</strong> — Vendas Clínicas · <strong>Abbott</strong> — Especialista Clínico Eletrofisiologia · <strong>Align Technology</strong></td><td>Marketing, vendas e aplicação clínica de dispositivo.</td></tr>
+<tr><td><strong>Propagandistas</strong> (Piracanjuba, Jobbol, U.SK)</td><td>Propaganda médica.</td></tr>
+<tr><td><strong>Alignerr</strong> — MSL</td><td>Trabalho remoto por hora em dólar. Não é posição de MSL em indústria.</td></tr>
+</table>
+</div></details><details class="sec" open><summary><span class="stit">Ordem sugerida</span></summary><div class="sbody">
+<ul class="lst">
+  <li><strong>Johnson &amp; Johnson primeiro, e hoje.</strong> A vaga tem um dia e já passou de cem candidaturas. É remota, em São Paulo, e o requisito de experiência simplesmente não existe.</li>
+  <li><strong>Vale acionar a rede na J&amp;J antes ou junto do envio.</strong> Fernanda Gomiero é Senior Medical Manager de Hematologia da companhia, e a Valéria Vianna veio de lá — ela conhece a casa por dentro e foi quem te indicou na AbbVie.</li>
+  <li><strong>Boehringer no mesmo dia.</strong> Com cinco praças abertas, vale escrever para a Lívia Gamba: não perguntando de vaga, e sim dizendo que viu a expansão do time e perguntando qual linha faz mais sentido para o perfil que ela já encaminhou.</li>
+  <li><strong>Snibe e GSK Jornada do Paciente</strong> podem ir na mesma semana. Nenhuma das duas disputa com as outras.</li>
+</ul>
+</div></details>
+
+<footer><span class="l">Consultoria VM.K · Carreira &amp; Liderança</span><span class="r">Luciana Bonome</span></footer>
+</div>
+<script>
+(function(){var K="luciana-vagas-15dez";
+var s=JSON.parse(localStorage.getItem(K)||"{}");
+document.querySelectorAll(".ck input").forEach(function(c,i){
+  if(s[i])c.checked=true;
+  c.addEventListener("change",function(){s[i]=c.checked;localStorage.setItem(K,JSON.stringify(s));});
+});})();
+</script>
+</body></html>
